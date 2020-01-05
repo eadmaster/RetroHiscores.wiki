@@ -9,6 +9,11 @@ Because they are not portable across different emulators and may even break betw
 - they take less space;
 - easier to implement than full savestate support in most cases.
 
+>  Why `.hi` hiscore files are worse?
+
+- they need the correct RAM addresse(s) to be found for each game and stored in the [datfile](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat);
+- they do not have any header, so correct file naming must be kept to work properly (this could be changed in the future, but i think it is better to keep MAME compatibility atm).
+
 > What about Retroarch support?
 
 I am considering porting the MAME plugin to Retroarch once [lua scripting is added](https://github.com/libretro/RetroArch/issues/6454).
