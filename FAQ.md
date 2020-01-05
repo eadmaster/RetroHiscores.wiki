@@ -11,5 +11,5 @@ Because they are not portable across different emulators and may even break betw
 
 > What about Retroarch support?
 
-I am considering porting the MAME plugin for Retroarch once [lua scripting is added](https://github.com/libretro/RetroArch/issues/6454).
+I am considering porting the MAME plugin to Retroarch once [lua scripting is added](https://github.com/libretro/RetroArch/issues/6454).
 In the meanwhile exporting hiscores with my [crappy python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) is the only way to go.
