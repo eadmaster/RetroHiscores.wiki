@@ -1,4 +1,3 @@
-# Games that needs hiscore codes
 
 ## NES
 
