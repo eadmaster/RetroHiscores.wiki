@@ -7,7 +7,8 @@ Because they are not portable across different emulators and may even break betw
 
 - they are emulator-agnostic;
 - they take less space;
-- easier to implement than full savestate support in most cases.
+- easier to implement than full savestate support in most cases;
+- in addition to hiscores, they could easily save extra stuff like settings, game progress, etc.
 
 >  Why `.hi` hiscore files are worse?
 
@@ -18,3 +19,4 @@ Because they are not portable across different emulators and may even break betw
 
 I am considering porting the MAME plugin to Retroarch once [lua scripting is added](https://github.com/libretro/RetroArch/issues/6454).
 In the meanwhile exporting hiscores with my [crappy python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) is the only way to go.
+Try the generated `*.hi` files with MAME to see if they are working properly.
