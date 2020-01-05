@@ -11,8 +11,8 @@
 
 ## SMD
 
- - Thunder Force VI (...)
- - Shinobi 3: Return of the Ninja Master (...)
- - Elemental Master 
+ - Thunder Force VI (`genesis.tf4`, `tf4j`)
+ - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)
+ - Elemental Master (`genesis.elemast`)
 
 
