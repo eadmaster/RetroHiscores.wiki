@@ -8,7 +8,7 @@ Because they are not portable across different emulators and may even break betw
 - they are emulator-agnostic (and often region-agnostic too);
 - they take less space;
 - they are easier to support and more reliable than savestates in most cases;
-- in addition to hiscores, they could save extra stuff like settings, unlocked stuff, game progress, etc.
+- in addition to hiscores, they could save extra stuff like settings, unlocked extras, game progress, etc.
 
 >  Why `.hi` hiscore files are worse?
 
