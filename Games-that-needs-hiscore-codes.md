@@ -16,11 +16,14 @@
 
  - Axelay (`snes,axelay`)
 
+## PC Engine / TurboGrafx-16
+
+ - Blazing Lazers | GunHed ()
 
 ## Genesis
 
  - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
- - Thunder Force VI (`genesis.tf4j`)
+ - Thunder Force VI (`genesis.tf4j`) | Lightening Force
  - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)
  - Elemental Master (`genesis.elemast`)
 
