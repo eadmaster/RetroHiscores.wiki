@@ -1,4 +1,4 @@
-Contributions are welcomed since i am very slow at finding ram addresses, just send me a pull request on this file. Please include an hiscore file sample in the `hi` dir, so i can quickly check that the code is working correctly.
+Contributions are welcomed since i am very slow at finding ram addresses, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the code is working correctly.
 
 Feel free to open an issue to request a game to be added into this list
 
@@ -73,5 +73,5 @@ Feel free to open an issue to request a game to be added into this list
  - Valkire no Densetsu - Namco Museum Volume 5
 
 
-TIP: for a quick-search in the MAME softlist use this: `mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less`
+TIP: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
