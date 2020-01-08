@@ -1,3 +1,6 @@
+Contributions are welcomed since i am very slow at finding ram addresses, just send me a pull request on this file. Please include an hiscore file sample in the `hi` dir, so i can quickly check that the code is working correctly.
+
+Feel free to open an issue to request a game to be added into this list
 
 ## NES
 
