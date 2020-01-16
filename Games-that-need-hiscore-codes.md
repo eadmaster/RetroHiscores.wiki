@@ -5,15 +5,15 @@ Feel free to open an issue to request a game to be added into this list
 ## NES
 
  - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer
- - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster
- - Contra (`nes.contraj`) 
- - Super Contra (J)
+ - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
+ - Contra (`nes.contraj`)   http://retroachievements.org/game/1447
+ - Super Contra (J), Super C  http://retroachievements.org/Game/1989
  - Burai Fighter 
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Summer Carnival '92 - Recca
- - Bucky O'Hare 
- - Matendouji | Conquest of the Crystal Palace
- - New Ghostbusters II (J)
+ - Bucky O'Hare   http://retroachievements.org/game/2360
+ - Matendouji | Conquest of the Crystal Palace  http://retroachievements.org/game/1631
+ - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Duck Hunt (`nes,duckhunt`)
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
 
@@ -24,16 +24,16 @@ Feel free to open an issue to request a game to be added into this list
 
 ## SNES
 
- - ~~Axelay (`snes,axelay`)~~  done by eadmaster
- - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster
- - Contra III - The Alien Wars 
+ - ~~Axelay (`snes,axelay`)~~  done by eadmaster, TODO: add options
+ - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
+ - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Marchen Adventure Cotton 100%
- - Super Aleste | Space Megaforce
+ - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
 
 
 ## PC Engine / TurboGrafx-16
 
- - Blazing Lazers | GunHed
+ - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
 
 
 ## Sega Master System
@@ -41,7 +41,7 @@ Feel free to open an issue to request a game to be added into this list
  - Aleste
  - Power Strike 2 (E)
  - Fantasy Zone II - The Tears of Opa-Opa 
- - Maze Hunter 3D
+ - Maze Hunter 3D  http://retroachievements.org/Game/10770
 
 ## Game Gear
 
@@ -52,18 +52,18 @@ Feel free to open an issue to request a game to be added into this list
 ## Genesis
 
  - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
- - Thunder Force VI (`genesis.tf4j`) | Lightening Force
- - Revenge of Shinobi, The 
- - Shadow Dancer - The Secret of Shinobi
- - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)
- - Elemental Master (`genesis.elemast`)
- - Panorama Cotton 
- - Space Harrier II 
- - Trouble Shooter
- - Battle Mania - Dai Gin Jou
- - Streets of Rage
- - Super Fantasy Zone
- - Ranger-X
+ - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
+ - Revenge of Shinobi, The   http://retroachievements.org/Game/94
+ - Shadow Dancer - The Secret of Shinobi  http://retroachievements.org/Game/98
+ - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)  http://retroachievements.org/Game/64
+ - Elemental Master (`genesis.elemast`)  http://retroachievements.org/Game/4247
+ - Panorama Cotton  http://retroachievements.org/Game/4382
+ - Space Harrier II  http://retroachievements.org/Game/81
+ - Trouble Shooter  http://retroachievements.org/Game/4726
+ - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
+ - Streets of Rage  http://retroachievements.org/Game/55
+ - Super Fantasy Zone  http://retroachievements.org/Game/2348
+ - Ranger-X  http://retroachievements.org/Game/556
 
 ## Saturn
 
