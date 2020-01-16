@@ -25,7 +25,7 @@ Feel free to open an issue to request a game to be added into this list
 ## SNES
 
  - ~~Axelay (`snes,axelay`)~~  done by eadmaster
- - Choujikuu Yousai Macross - Scrambled Valkyrie (J)
+ - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster
  - Contra III - The Alien Wars 
  - Marchen Adventure Cotton 100%
  - Super Aleste | Space Megaforce
