@@ -2,7 +2,7 @@ Contributions are welcomed since i am very slow at finding codes, just send me a
 
 Feel free to open an issue to request a game to be added into this list.
 
-TIP: to speedup the search try looking in [RetroAchievements](http://retroachievements.org).
+TIP: to speedup the search try looking in existing [RetroAchievements](http://retroachievements.org).
 
 TIP2: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
