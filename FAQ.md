@@ -17,5 +17,11 @@ Because they are not portable across different emulators and may even break betw
 
 > What about Retroarch support?
 
-I am considering porting the MAME plugin to Retroarch once [lua scripting is added](https://github.com/libretro/RetroArch/issues/6454).
-In the meanwhile exporting hiscores with my [crappy python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) is the only way to go.
+I am considering writing a companion script using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/) + [some undocumented commands](https://github.com/libretro/RetroArch/pull/3068).
+Btw the best solution would be porting the MAME plugin to [a builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454).
+In the meanwhile you can try exporting hiscores with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility, YMMV with different emulators).
+
+> What about flashcarts support?
+
+Probably doable on flashcarts that have system RAM access like the sd2snes/FXPAK PRO and the Mega Everdrive.
+However i think it is not worth asking until we have quite a bit of codes in the datfile, so [contribute finding them if interested](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes).
