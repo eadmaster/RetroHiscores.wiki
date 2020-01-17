@@ -19,7 +19,7 @@ Because they are not portable across different emulators and may even break betw
 
 I am considering writing a companion script using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/) + [some undocumented commands](https://github.com/libretro/RetroArch/pull/3068).
 Btw the best solution would be porting the MAME plugin to [a builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454).
-In the meanwhile you can try exporting hiscores with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility, YMMV with different emulators).
+In the meanwhile you can try exporting hiscores from savestates with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility, YMMV with different emulators).
 
 > What about flashcarts support?
 
