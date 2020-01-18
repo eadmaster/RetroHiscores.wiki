@@ -74,10 +74,12 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Granada
+ - Hellfire
  - Sol-Deace
  - Steel Empire, The
  - Whip Rush 2222 AD
  - Wings of Wor | Gynoug
+ - Zero Wing (J)
 
 ## Saturn
 
