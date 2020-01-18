@@ -69,6 +69,15 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Streets of Rage  http://retroachievements.org/Game/55
  - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Ranger-X  http://retroachievements.org/Game/556
+ - Arrow Flash 
+ - Eliminate Down
+ - Gaiares
+ - GleyLancer | Advanced Busterhawk Gley Lancer
+ - Granada
+ - Sol-Deace
+ - Steel Empire, The
+ - Whip Rush 2222 AD
+ - Wings of Wor | Gynoug
 
 ## Saturn
 
