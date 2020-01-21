@@ -83,6 +83,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 
 ## Saturn
 
+ - Darius Gaiden
+
 ## Playstation
 
  - CyberSled
