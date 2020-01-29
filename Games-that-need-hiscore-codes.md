@@ -1,8 +1,8 @@
-Contributions are welcomed since i am very slow at finding codes, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the code is working correctly.
+Contributions are welcomed since i am very slow at finding codes, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/plugins/console_hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the code is working correctly.
 
 Feel free to open an issue to request a game to be added into this list.
 
-TIP: to speedup the search try looking in existing [RetroAchievements](http://retroachievements.org).
+TIP: to speedup the search try looking for address pointers in [RetroAchievements](http://retroachievements.org) and [GameHacking.org](https://gamehacking.org/).
 
 TIP2: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
