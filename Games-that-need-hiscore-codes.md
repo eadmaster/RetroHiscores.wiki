@@ -24,6 +24,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Felix the Cat (U)
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
+ - Tokkyuu Shirei | Solbrain | Shatterhand (U)
  - Robocco Wars
  - Zombie Nation 
 
