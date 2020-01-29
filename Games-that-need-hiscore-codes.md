@@ -26,6 +26,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Tokkyuu Shirei | Solbrain | Shatterhand (U)
  - Robocco Wars
+ - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
 
 ## GB
@@ -58,7 +59,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 
  - Fantasy Zone Gear
  - GG Aleste 2 - Power Strike II 
-
+ - GG Shinobi
+ - Sonic Drift 2
 
 ## Genesis
 
