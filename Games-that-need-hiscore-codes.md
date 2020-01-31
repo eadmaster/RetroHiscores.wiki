@@ -39,7 +39,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Axelay (`snes,axelay`)~~  done by eadmaster, TODO: add options
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
- - Marchen Adventure Cotton 100%
+ - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
  - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
 
 
