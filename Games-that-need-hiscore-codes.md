@@ -89,6 +89,10 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Wings of Wor | Gynoug
  - Zero Wing (J)
 
+## Sega CD
+
+ - Android Assault: The Revenge of Bari-Arm (U)
+
 ## Saturn
 
  - Darius Gaiden
