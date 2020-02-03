@@ -78,6 +78,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Ranger-X  http://retroachievements.org/Game/556
  - Arrow Flash 
+ - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Eliminate Down
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
