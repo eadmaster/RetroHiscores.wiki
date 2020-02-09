@@ -14,9 +14,9 @@ Because they are not portable across different emulators and may even break betw
 
 - they need the correct RAM address(es) to be found for each game and stored in the [datfile](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat);
 - they do not have any header and integrity check, so correct file naming must be kept for them to work properly.
-- they could still break if the corresponding code in the datfile is changed.
+- they could still break if the corresponding codes in the datfile are changed.
 
-See [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1) that addresses these issues.
+To address these issues see [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1).
 
 > What about Retroarch support?
 
