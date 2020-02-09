@@ -32,7 +32,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 ## GB
 
  - ~~Tetris (gameboy,tetris)~~  done by Leezer
-
+ - Castlevania Adventure
 
 ## SNES
 
