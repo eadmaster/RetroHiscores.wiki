@@ -20,9 +20,8 @@ See [my proposal for a new hiscore file format](https://github.com/eadmaster/con
 
 > What about Retroarch support?
 
-I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/).
-Btw the best solution would be running the MAME plugin using [a builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454).
-As alternative you can try exporting hiscores from savestates with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility, YMMV with different emulators).
+I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). If [a builtin lua interpreter is added in RA](https://github.com/libretro/RetroArch/issues/6454) then the MAME plugin could be ported.
+As alternative you can try exporting hiscores from savestates with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility with different emulators).
 
 > What about flashcarts support?
 
