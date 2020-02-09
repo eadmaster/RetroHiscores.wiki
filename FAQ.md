@@ -3,17 +3,20 @@
 
 Because they are not portable across different emulators and may even break between different versions of the same emulator.
 
->  Why `.hi` hiscore files are better?
+>  What is good about `.hi` hiscore files?
 
 - they are emulator-agnostic (and often region-agnostic too);
 - they take less space;
 - they are easier to support and more reliable than savestates in most cases;
 - in addition to hiscores, they could save extra stuff like settings, unlocked extras, game progress, etc.
 
->  Why `.hi` hiscore files are worse?
+>  What is bad about `.hi` hiscore files?
 
 - they need the correct RAM address(es) to be found for each game and stored in the [datfile](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat);
 - they do not have any header and integrity check, so correct file naming must be kept for them to work properly.
+- they could still break if the corresponding code in the datfile is changed.
+
+See [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1) that addresses these issues.
 
 > What about Retroarch support?
 
