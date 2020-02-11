@@ -35,6 +35,9 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 
  - ~~Tetris (gameboy,tetris)~~  done by Leezer
  - Castlevania Adventure
+ - Motocross Maniacs | Bikers - Konami GB Collection Vol.3 (E) [C][!]
+ - Lucky Monkey | Spanky's Quest (U)
+ 
 
 ## SNES
 
@@ -58,6 +61,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 ## Sega Master System
  
  - Aleste
+ - Alex Kidd in Shinobi World
  - Power Strike 2 (E)
  - Fantasy Zone II - The Tears of Opa-Opa 
  - Maze Hunter 3D  http://retroachievements.org/Game/10770
@@ -91,6 +95,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Granada
  - Hellfire
+ - OutRun 2019
  - Sol-Deace
  - Steel Empire, The
  - Whip Rush 2222 AD
