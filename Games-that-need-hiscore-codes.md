@@ -21,9 +21,11 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Duck Hunt (`nes,duckhunt`)
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
- - Felix the Cat (U)
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
+ - Felix the Cat (U)
+ - Hudson's Adventure Island II  (top score shown during the demo)
+ - Hudson's Adventure Island III  (top score shown during the demo)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U)
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
@@ -39,7 +41,12 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Axelay (`snes,axelay`)~~  done by eadmaster, TODO: add options
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
+ - Darius Force (J) | Super Nova (U)
+ - Darius Twin (U)
+ - Final Fight 2
+ - Joe & Mac
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
+ - Sword Maniac | X-Kaliber 2097
  - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
 
 
