@@ -37,6 +37,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Castlevania Adventure
  - Motocross Maniacs | Bikers - Konami GB Collection Vol.3 (E) [C][!]
  - Lucky Monkey | Spanky's Quest (U)
+ - Bubble Ghost
+ - SolarStriker
  
 
 ## SNES
