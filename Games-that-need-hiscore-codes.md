@@ -30,6 +30,13 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
+ - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
+
+
+
+## FDS
+
+ - Tobidase Daisakusen | 3D Battles of World Runner
 
 ## GB
 
