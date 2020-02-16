@@ -33,7 +33,6 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
 
 
-
 ## FDS
 
  - Tobidase Daisakusen | 3D Battles of World Runner
@@ -61,6 +60,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
  - Sword Maniac | X-Kaliber 2097
  - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
+ - Super Earth Defense Force
 
 
 ## PC Engine / TurboGrafx-16
@@ -70,6 +70,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 
 ## Sega Master System
  
+ - Action Fighter
  - Aleste
  - Alex Kidd in Shinobi World
  - Power Strike 2 (E)
