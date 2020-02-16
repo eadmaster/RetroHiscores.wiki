@@ -44,6 +44,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 ## SNES
 
  - ~~Axelay (`snes,axelay`)~~  done by eadmaster, TODO: add options
+ - Bio Metal | BioMetal
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Darius Force (J) | Super Nova (U)
