@@ -26,6 +26,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Felix the Cat (U)
  - Hudson's Adventure Island II  (top score shown during the demo)
  - Hudson's Adventure Island III  (top score shown during the demo)
+ - Takahashi Meijin no Bugutte Honey (J)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U)
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
