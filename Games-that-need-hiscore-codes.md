@@ -31,6 +31,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
+ - Banana Prince
+ - Ganbare Goemon! - Karakuri Douchuu (J)
 
 
 ## FDS
@@ -61,6 +63,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Sword Maniac | X-Kaliber 2097
  - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
  - Super Earth Defense Force
+ - Super R-Type
 
 
 ## PC Engine / TurboGrafx-16
