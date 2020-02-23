@@ -33,6 +33,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
  - Banana Prince
  - Ganbare Goemon! - Karakuri Douchuu (J)
+ - Mad City (J) | Adventures of Bayou Billy (U)
 
 
 ## FDS
