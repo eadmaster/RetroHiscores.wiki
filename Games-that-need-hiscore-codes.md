@@ -60,6 +60,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Final Fight 2
  - Joe & Mac
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
+ - Phalanx - The Enforce Fighter A-144
  - Sword Maniac | X-Kaliber 2097
  - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
  - Super Earth Defense Force
