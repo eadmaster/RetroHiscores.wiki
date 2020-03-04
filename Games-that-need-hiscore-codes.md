@@ -106,6 +106,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Streets of Rage  http://retroachievements.org/Game/55
  - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Ranger-X  http://retroachievements.org/Game/556
+ - Air Buster
  - Arrow Flash 
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Eliminate Down
