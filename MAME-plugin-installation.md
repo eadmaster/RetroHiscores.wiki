@@ -1,4 +1,4 @@
-**NOTE: this is no longer necessary since the plugin was merged in MAME >= [v0.219](https://github.com/mamedev/mame/pull/6130).**
+**NOTE: this is no longer necessary since the plugin was merged in MAME >= [v0.220](https://github.com/mamedev/mame/pull/6130).**
 You may still want to copy-paste the latest codes from [this datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/console_hiscore/console_hiscore.dat) though.
 
 how to install the mame console_hiscore plugin manually:
