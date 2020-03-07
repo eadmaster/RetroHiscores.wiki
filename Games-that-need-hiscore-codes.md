@@ -110,6 +110,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Arrow Flash 
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Chiki Chiki Boys (UE)
+ - Darius II (J)
  - Eliminate Down
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
