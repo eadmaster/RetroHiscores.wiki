@@ -114,6 +114,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Granada
+ - Joe & Mac
  - Hellfire
  - OutRun 2019
  - Sol-Deace
