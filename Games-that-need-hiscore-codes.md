@@ -58,14 +58,14 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Darius Force (J) | Super Nova (U)  http://retroachievements.org/game/1223
- - Darius Twin (U)  http://retroachievements.org/game/868
- - Final Fight 2
+ - Darius Twin (U)  http://retroachievements.org/achievement/27242
+ - Final Fight 2  http://retroachievements.org/achievement/1059
  - Joe & Mac
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
  - Phalanx - The Enforce Fighter A-144
  - Sword Maniac | X-Kaliber 2097
- - Super Aleste | Space Megaforce  http://retroachievements.org/game/244
- - Super Earth Defense Force
+ - Super Aleste | Space Megaforce  http://retroachievements.org/achievement/44863
+ - Super Earth Defense Force  http://retroachievements.org/achievement/41382
  - Super R-Type
 
 
@@ -131,6 +131,11 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 ## Saturn
 
  - Darius Gaiden
+
+## Dreamcast
+
+ - Chaos Field
+ - Karous
 
 ## Playstation
 
