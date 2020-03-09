@@ -117,9 +117,12 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Granada
  - Joe & Mac
  - Hellfire
+ - Midnight Resistance
  - OutRun 2019
  - Sol-Deace
  - Steel Empire, The
+ - Twin Hawk
+ - Twin Cobra
  - Whip Rush 2222 AD
  - Wings of Wor | Gynoug
  - Zero Wing (J)
