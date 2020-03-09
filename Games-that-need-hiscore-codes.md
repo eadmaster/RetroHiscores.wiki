@@ -120,6 +120,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Hellfire
  - Midnight Resistance
  - OutRun 2019
+ - Raiden Densetsu ~ Raiden Trad
  - Sol-Deace
  - Steel Empire, The
  - Truxton
