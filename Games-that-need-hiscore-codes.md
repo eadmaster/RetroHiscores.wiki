@@ -112,6 +112,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Eliminate Down
+ - Fire Shark
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Granada
@@ -121,6 +122,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - OutRun 2019
  - Sol-Deace
  - Steel Empire, The
+ - Truxton
  - Twin Hawk
  - Twin Cobra
  - Whip Rush 2222 AD
