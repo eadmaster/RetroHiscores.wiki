@@ -123,6 +123,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Raiden Densetsu ~ Raiden Trad
  - Sol-Deace
  - Steel Empire, The
+ - Strider Hiryuu (J)
  - Truxton
  - Twin Hawk
  - Twin Cobra
