@@ -79,10 +79,12 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Action Fighter
  - Aleste
  - Alex Kidd in Shinobi World
- - Power Strike 2 (E)
+ - Bomber Raid
  - Fantasy Zone: The Maze | Opa Opa
  - Fantasy Zone II - The Tears of Opa-Opa 
  - Maze Hunter 3D  http://retroachievements.org/Game/10770
+ - Power Strike 2 (E)
+ - Wonder Boy
 
 ## Game Gear
 
