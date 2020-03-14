@@ -84,6 +84,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Fantasy Zone II - The Tears of Opa-Opa 
  - Maze Hunter 3D  http://retroachievements.org/Game/10770
  - Power Strike 2 (E)
+ - Shinobi
  - Wonder Boy
 
 ## Game Gear
