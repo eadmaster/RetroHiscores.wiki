@@ -19,10 +19,11 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Bucky O'Hare   http://retroachievements.org/game/2360
  - Matendouji | Conquest of the Crystal Palace  http://retroachievements.org/game/1631
  - ~~New Ghostbusters II (J)~~  done by eadmaster
- - Duck Hunt (`nes,duckhunt`)
+ - Daiku no Gen San | Hammerin' Harry
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
+ - Duck Hunt (`nes,duckhunt`)
  - Felix the Cat (U)
  - Hudson's Adventure Island II  (top score shown during the demo)
  - Hudson's Adventure Island III  (top score shown during the demo)
