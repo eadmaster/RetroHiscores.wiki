@@ -1,12 +1,14 @@
-# MAME ver. >= [v0.221]
+# MAME ver. >= v0.220
 
-You only need to download the [latest datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) and copy it in the MAME plugins/hiscore folder.
+1. you only need to download the [latest datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) and copy it in the MAME `plugins/hiscore` folder.
 
-# MAME ver. <= [v0.220]
+Continue from point 3. in the next 
+
+# MAME ver. <= v0.219
 
 how to install the mame console_hiscore plugin manually:
  1. download [this zip file](https://github.com/eadmaster/console_hiscore/archive/master.zip);
- 2. extract the `plugins/hiscore` subfolder in your mame installation path (e.g. `/usr/share/games/mame/plugins` on Linux) + overwrite the existing files;
+ 2. extract the `plugins/hiscore` subfolder in your mame installation path (e.g. `/usr/share/games/mame/plugins` on Linux) and overwrite the existing files;
  3. make sure `plugins` are enabled in you `mame.ini`;
  4. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` subfolder, and check if they are loading correctly.
 
