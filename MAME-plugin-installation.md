@@ -1,8 +1,9 @@
 # MAME ver. >= v0.220
 
-1. you only need to download the [latest datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) and copy it in the MAME `plugins/hiscore` folder.
+ 1. you only need to download the [latest datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) and copy it in the MAME `plugins/hiscore` folder.
  2. make sure `plugins` are enabled in you `mame.ini`;
- 3. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` subfolder, and check if they are loading correctly.
+ 3. create an `hi` folder in `$HOME/.mame` if it does not exists;
+ 4. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` subfolder, and check if they are loading correctly.
 
 # MAME ver. <= v0.219
 
