@@ -1,4 +1,7 @@
-# MAME ver. >= v0.220
+
+# MAME ver. >= v0.220 (WIP)
+
+[Pending MAME pull request](https://github.com/mamedev/mame/pull/6484).
 
  1. you only need to download the [latest datfile](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) and copy it in the MAME `plugins/hiscore` folder.
  2. make sure `plugins` are enabled in you `mame.ini`;
