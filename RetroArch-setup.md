@@ -8,4 +8,6 @@
 4. make sure Python 3 is installed in you system
 5. launch `tools/retroarch_hiscore_companion.bat` (on Windows) or `tools/retroarch_hiscore_companion.sh` (on linux) and check the console output for error messages. If it says `DEBUG:root:found hiscore patches` everything is working fine.
 
+Hiscore files (`*.hi`) are saved and loaded in the `savefile_directory` by default.
+
 
