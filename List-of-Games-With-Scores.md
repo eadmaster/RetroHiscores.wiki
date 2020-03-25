@@ -76,3 +76,39 @@ Aims to be a comprehensive list of all games that track scores, based on the No-
  - Burger Time (U)
  - Buzz & Waldog (U)
  - B-Wings (J)
+
+## Fourth Generation
+### SNES
+
+ - 3 Ninjas Kick Back
+ - Acrobat Mission
+ - Action Pachio
+ - Actraiser 2
+ - Addams Family
+ - Adventures of Batman & Robin
+ - Adventures of Dr. Franken
+ - Adventures of Kid Kleets / Soccer Kid
+ - Adventures of Mighty Max
+ - Adventures of Rocky and Bullwinkle and Friends
+ - Adventures of Yogi Bear
+ - Aero Fighters
+ - Aero The Acrobat
+ - Aero The Acrobat 2
+ - Akumajou Dracula (J) / Super Castlevania IV (U)
+ - Akumajou Dracula XX (J) / Dracula X (U)
+ - Alcahest (J)
+ - Alfred Chicken (E)
+ - Alien vs Predator
+ - Amazing Spiderman - Lethal Foes
+ - American Tail - Fievel Goes West
+ - Araiguma Rascal
+ - Arcade's Greatest Hits - Atari Collection 1
+ - Archer Maclean's Super Dropzone
+ - Arcus Odyssey (U Proto) / Arcus Spirits
+ - Area 88 (J) / 
+ - Arkanoid Doh It Again
+ - Art of Fighting
+ - Ashita no Joe
+ - Asterix & Obelix
+ - Asterix
+ - Axelay
