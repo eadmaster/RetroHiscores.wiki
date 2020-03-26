@@ -23,7 +23,7 @@ These MAME versions have no lua scripting support, but you can still generate hi
 # Hiscores location
 
 Hiscore files (`*.hi`) are saved and loaded by default in the **current working dir from where mame is started**.
-To change this path to a fixed one, you have to create a file named `hiscore.ini` in your mame `ini` user folder (`$HOME/.mame/ini`) with this contents:
+To change this path to a fixed location, you have to create a file named `hiscore.ini` in your mame `ini` user folder (`$HOME/.mame/ini`) with this contents:
 
 ````
 hi_path       $HOME/.mame/hi
