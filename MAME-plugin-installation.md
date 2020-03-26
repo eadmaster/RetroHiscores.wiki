@@ -19,3 +19,13 @@ TIP: you can run mame in verbose mode and check the console logs.
 # MAME ver. <= v0.192
 
 These MAME versions have no lua scripting support, but you can still generate hiscores via debug scripts. Check [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/mame_mkhiscoredebugscript.py).
+
+# Hiscores location
+
+Hiscore files (`*.hi`) are saved and loaded in the **current working dir** from where mame is started.
+To change this path to a fixed one, you have to create a file named `hiscore.ini` in your mame `ini` user folder with this contents:
+
+````
+hi_path       $HOME/.mame/hi
+````
+
