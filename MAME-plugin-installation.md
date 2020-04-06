@@ -1,5 +1,5 @@
 
-# MAME ver. >= v0.220 (WIP)
+# MAME ver. >= v0.221 (WIP)
 
 [Pending MAME pull request](https://github.com/mamedev/mame/pull/6484).
 
@@ -10,7 +10,7 @@
 
 TIP: you can run mame in verbose mode and check the console logs.
 
-# MAME ver. <= v0.219
+# MAME ver. <= v0.220
 
  1. download [this zip file](https://github.com/eadmaster/console_hiscore/archive/master.zip);
  2. extract the `plugins/hiscore` subfolder in your mame installation path (e.g. `/usr/share/games/mame/plugins` on Linux) and overwrite the existing files;
