@@ -4,6 +4,7 @@ TIP: to speedup the search try looking for address pointers in [RetroAchievement
 
 TIP2: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
+If you need help feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues).
 
 ## NES
 
@@ -15,7 +16,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Summer Carnival '92 - Recca
  - Bucky O'Hare   http://retroachievements.org/game/2360
- - Matendouji | Conquest of the Crystal Palace  http://retroachievements.org/game/1631
+ - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Daiku no Gen San | Hammerin' Harry
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
@@ -23,7 +24,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Duck Hunt (`nes,duckhunt`)
  - Felix the Cat (U)
- - Hudson's Adventure Island II  (top score shown during the demo)
+ - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - Hudson's Adventure Island III  (top score shown during the demo)
  - Takahashi Meijin no Bugutte Honey (J)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U)
