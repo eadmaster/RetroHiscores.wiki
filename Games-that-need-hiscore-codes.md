@@ -16,7 +16,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Burai Fighter 
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Summer Carnival '92 - Recca
- - ~~Bucky O'Hare~~ done by KorobonFan, still need testing
+ - ~~Bucky O'Hare~~ done by KorobonFan, TODO: fix overwriting
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Daiku no Gen San | Hammerin' Harry
