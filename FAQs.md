@@ -27,4 +27,4 @@ As alternative you can try exporting hiscores from savestates with [this python 
 > What about flashcarts support?
 
 Probably doable on flashcarts that have system RAM access like the sd2snes/FXPAK PRO and the Mega Everdrive.
-However i think it is not worth asking until we have quite a bit of codes in the datfile, so [contribute finding them if interested](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes).
+However i think it is not worth asking until we have enough codes in the datfile, so [help adding them if interested](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes).
