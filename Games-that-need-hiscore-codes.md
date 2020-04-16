@@ -4,18 +4,18 @@ TIP: to speedup the search try looking for address pointers in [RetroAchievement
 
 TIP2: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
-If you need help feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues).
+If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
 
 ## NES
 
- - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer
+ - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
  - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - Contra (`nes.contraj`)   http://retroachievements.org/game/1447
  - Super Contra (J), Super C  http://retroachievements.org/Game/1989
  - Burai Fighter 
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Summer Carnival '92 - Recca
- - Bucky O'Hare   http://retroachievements.org/game/2360
+ - ~~Bucky O'Hare~~ done by KorobonFan, still need testing
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Daiku no Gen San | Hammerin' Harry
@@ -25,16 +25,16 @@ If you need help feel free to open an [issue here](https://github.com/eadmaster/
  - Duck Hunt (`nes,duckhunt`)
  - Felix the Cat (U)
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
- - Hudson's Adventure Island III  (top score shown during the demo)
+ - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
  - Takahashi Meijin no Bugutte Honey (J)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U)
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
- - Banana Prince
+ - ~~Banana Prince~~ done by KorobonFan, to be merged
  - Ganbare Goemon! - Karakuri Douchuu (J)
- - Mad City (J) | Adventures of Bayou Billy (U)
+ - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
 
 
 ## FDS
