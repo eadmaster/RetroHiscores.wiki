@@ -3,7 +3,7 @@ There are 3 kind of games:
 2. games with hiscores keeping and viewing support, but no builtin save support, so they are lost once the machine is powered off (like NES Super Mario Bros and the others in this list
 3. games with no native hiscores keeping and viewing support (like NES Super Mario Bros 3, which only keeps the score of the current session)
 
-Actually i am only interested in games of the 2nd kind.
+**Actually i am only interested in games of the 2nd kind.**
 
 Btw adding support for hiscore keeping to games of the 3rd type is totally doable, so i am opening an [issue for that](https://github.com/eadmaster/console_hiscore/issues/2).
 
