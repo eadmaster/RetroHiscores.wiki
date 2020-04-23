@@ -37,7 +37,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
  - Takahashi Meijin no Bugutte Honey (J)
- - Tokkyuu Shirei | Solbrain | Shatterhand (U)
+ - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown when dying)
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
