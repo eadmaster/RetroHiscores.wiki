@@ -137,6 +137,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Sol-Deace
  - Steel Empire, The
  - Strider Hiryuu (J)
+ - Target Earth (U) | Assault Suits Leynos (J)
  - Truxton
  - Twin Hawk
  - Twin Cobra
