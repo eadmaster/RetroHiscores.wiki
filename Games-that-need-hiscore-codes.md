@@ -72,7 +72,9 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Darius Force (J) | Super Nova (U)  http://retroachievements.org/game/1223
  - Darius Twin (U)  http://retroachievements.org/achievement/27242
+ - Final Fight
  - Final Fight 2  http://retroachievements.org/achievement/1059
+ - Gradius III
  - Gokujou Parodius
  - Joe & Mac
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
@@ -83,7 +85,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Super Aleste | Space Megaforce  http://retroachievements.org/achievement/44863
  - Super Earth Defense Force  http://retroachievements.org/achievement/41382
  - Super R-Type
-
+ - Undercover Cops
 
 ## PC Engine / TurboGrafx-16
 
