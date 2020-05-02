@@ -81,10 +81,11 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Parodius Da
  - Phalanx - The Enforce Fighter A-144
  - Street Fighter II The World Warrior
- - Sword Maniac | X-Kaliber 2097
+ - Sunset Riders
  - Super Aleste | Space Megaforce  http://retroachievements.org/achievement/44863
  - Super Earth Defense Force  http://retroachievements.org/achievement/41382
  - Super R-Type
+ - Sword Maniac | X-Kaliber 2097
  - Undercover Cops
 
 ## PC Engine / TurboGrafx-16
