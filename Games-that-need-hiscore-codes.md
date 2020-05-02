@@ -134,6 +134,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Chiki Chiki Boys (UE)
  - Darius II (J)
+ - Dangerous Seed
+ - DJ Boy
  - Eliminate Down
  - ESWAT: City Under Siege
  - Fire Shark
@@ -145,6 +147,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Midnight Resistance
  - OutRun 2019
  - Raiden Densetsu ~ Raiden Trad
+  - Rainbow Islands - The Story of Bubble Bobble 2
  - Sol-Deace
  - Steel Empire, The
  - Strider Hiryuu (J)
