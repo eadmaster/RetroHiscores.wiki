@@ -30,6 +30,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - ~~Bucky O'Hare~~ done by KorobonFan, TODO: fix overwriting
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
+ - Balloon Fight
  - Daiku no Gen San | Hammerin' Harry
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
  - Double Dragon (U)
