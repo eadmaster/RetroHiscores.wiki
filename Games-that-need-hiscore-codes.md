@@ -134,6 +134,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Eliminate Down
+ - ESWAT: City Under Siege
  - Fire Shark
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
