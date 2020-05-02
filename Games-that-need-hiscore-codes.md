@@ -20,6 +20,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 
  - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
  - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
+ - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
+ - ~~Banana Prince~~ done by KorobonFan, to be merged
  - Contra (`nes.contraj`)   http://retroachievements.org/game/1447
  - Super Contra (J), Super C  http://retroachievements.org/Game/1989
  - Burai Fighter 
@@ -34,6 +36,8 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Duck Hunt (`nes,duckhunt`)
  - Felix the Cat (U)
+ - Ganbare Goemon! - Karakuri Douchuu (J)
+ - Ghosts'n Goblins 
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
  - Takahashi Meijin no Bugutte Honey (J)
@@ -41,9 +45,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
- - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
- - ~~Banana Prince~~ done by KorobonFan, to be merged
- - Ganbare Goemon! - Karakuri Douchuu (J)
+
  - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
 
 
