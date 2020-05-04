@@ -96,7 +96,10 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
 ## PC Engine / TurboGrafx-16
 
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
-
+ - Bikkuriman World (J)
+ - Gradius (J)
+ - Kiki Kaikai (J)
+ - Mr. Heli no Daibouken
 
 ## Sega Master System
  
