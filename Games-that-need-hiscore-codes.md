@@ -79,6 +79,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Gokujou Parodius
  - Joe & Mac
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
+ - Ninja Warriors Again, The (J)
  - Parodius Da
  - Phalanx - The Enforce Fighter A-144
  - Street Fighter II The World Warrior
