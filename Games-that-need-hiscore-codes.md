@@ -100,6 +100,7 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Gradius (J)
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
+ - Salamander (J)
 
 ## Sega Master System
  
