@@ -89,6 +89,10 @@ TIP2: for a quick-search in the MAME softlist use this bash function: `messfind(
  - Sword Maniac | X-Kaliber 2097
  - Undercover Cops
 
+## GBA
+
+ - Pocky & Rocky with Becky (U) | Kiki Kaikai Advance (J)
+
 ## PC Engine / TurboGrafx-16
 
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
