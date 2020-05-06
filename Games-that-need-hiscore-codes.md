@@ -1,7 +1,7 @@
 There are 3 kind of games:
 1. games with records/top/hiscores keeping and viewing logic + builtin save support for them (e.g. SNES F-Zero)
 2. games with hiscores keeping and viewing logic, but no builtin save support, so they are lost once the machine is powered off (like NES Super Mario Bros and the others in this list)
-3. games with no native hiscores keeping and viewing logic, which only keeps the score of the current session (like NES Super Mario Bros 3)
+3. games with no native hiscores keeping and viewing logic, which only keep the score of the current session (like NES Super Mario Bros 3)
 
 **Actually i am only interested in games of the 2nd kind.**
 
