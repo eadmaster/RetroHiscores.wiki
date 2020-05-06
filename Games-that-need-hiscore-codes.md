@@ -11,7 +11,7 @@ Contributions are welcomed since i am very slow at finding new codes, just send 
 
 If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
 
-TIP: A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
+A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
 
 
 ## NES
