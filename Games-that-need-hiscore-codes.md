@@ -11,11 +11,7 @@ Contributions are welcomed since i am very slow at finding new codes, just send 
 
 If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
 
-TIP1: A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
-
-TIP2: to speedup the search try looking for address pointers in [RetroAchievements](http://retroachievements.org) and [GameHacking.org](https://gamehacking.org/).
-
-TIP3: for a quick-search in the MAME softlist use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
+TIP: A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
 
 
 ## NES
