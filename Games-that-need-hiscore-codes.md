@@ -154,7 +154,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Midnight Resistance
  - OutRun 2019
  - Raiden Densetsu ~ Raiden Trad
-  - Rainbow Islands - The Story of Bubble Bobble 2
+ - Rainbow Islands - The Story of Bubble Bobble 2
+ - Ristar
  - Sol-Deace
  - Steel Empire, The
  - Strider Hiryuu (J)
