@@ -19,29 +19,30 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
  - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
+ - Balloon Fight
  - ~~Banana Prince~~ done by KorobonFan, to be merged
+ - Burai Fighter 
+ - ~~Bucky O'Hare~~ done by KorobonFan, TODO: fix overwriting
  - Contra (`nes.contraj`)   http://retroachievements.org/game/1447
  - Super Contra (J), Super C  http://retroachievements.org/Game/1989
- - Burai Fighter 
- - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
- - Summer Carnival '92 - Recca
- - ~~Bucky O'Hare~~ done by KorobonFan, TODO: fix overwriting
- - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
- - ~~New Ghostbusters II (J)~~  done by eadmaster
- - Balloon Fight
  - Daiku no Gen San | Hammerin' Harry
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Duck Hunt (`nes,duckhunt`)
  - Felix the Cat (U)
+ - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Ganbare Goemon! - Karakuri Douchuu (J)
  - Ghosts'n Goblins 
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
+ - Isolated Warrior
+ - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
+ - ~~New Ghostbusters II (J)~~  done by eadmaster
+ - Robocco Wars
+ - Summer Carnival '92 - Recca
  - Takahashi Meijin no Bugutte Honey (J)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown when dying)
- - Robocco Wars
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
 
