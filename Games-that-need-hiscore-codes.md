@@ -16,8 +16,6 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## NES
 
- - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
- - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
  - Balloon Fight
  - ~~Banana Prince~~ done by KorobonFan, to be merged
@@ -34,19 +32,20 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Ganbare Goemon! - Karakuri Douchuu (J)
  - Ghosts'n Goblins 
+ - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
  - Isolated Warrior
+ - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
  - Robocco Wars
  - Summer Carnival '92 - Recca
+ - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
  - Takahashi Meijin no Bugutte Honey (J)
- - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown when dying)
+ - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown at game over screen)
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation 
-
- - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
 
 
 ## FDS
