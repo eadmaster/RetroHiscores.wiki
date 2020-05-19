@@ -142,7 +142,9 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Granada
  - Joe & Mac
  - Hellfire
+ - Mercs
  - Midnight Resistance
+ - OutRun
  - OutRun 2019
  - Panorama Cotton  http://retroachievements.org/Game/4382
  - Raiden Densetsu ~ Raiden Trad
