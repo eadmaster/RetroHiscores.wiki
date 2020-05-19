@@ -123,26 +123,16 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## Genesis
 
- - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
- - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
- - Revenge of Shinobi, The   http://retroachievements.org/Game/94
- - Shadow Dancer - The Secret of Shinobi  http://retroachievements.org/Game/98
- - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)  http://retroachievements.org/Game/64
- - Elemental Master (`genesis.elemast`)  http://retroachievements.org/Game/4247
- - Panorama Cotton  http://retroachievements.org/Game/4382
- - Space Harrier II  http://retroachievements.org/Game/81
- - Trouble Shooter  http://retroachievements.org/Game/4726
- - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
- - Streets of Rage  http://retroachievements.org/Game/55
- - Super Fantasy Zone  http://retroachievements.org/Game/2348
- - Ranger-X  http://retroachievements.org/Game/556
  - Air Buster
+ - Alien Soldier
  - Arrow Flash 
+ - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Dangerous Seed
  - DJ Boy
+ - Elemental Master (`genesis.elemast`)  http://retroachievements.org/Game/4247
  - Eliminate Down
  - ESWAT: City Under Siege
  - Fire Shark
@@ -153,13 +143,24 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Hellfire
  - Midnight Resistance
  - OutRun 2019
+ - Panorama Cotton  http://retroachievements.org/Game/4382
  - Raiden Densetsu ~ Raiden Trad
  - Rainbow Islands - The Story of Bubble Bobble 2
+ - Ranger-X | Ex-Ranza http://retroachievements.org/Game/556
+ - Revenge of Shinobi, The   http://retroachievements.org/Game/94
  - Ristar
+ - Shadow Dancer - The Secret of Shinobi  http://retroachievements.org/Game/98
+ - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)  http://retroachievements.org/Game/64
+ - Space Harrier II  http://retroachievements.org/Game/81
  - Sol-Deace
  - Steel Empire, The
+ - Streets of Rage  http://retroachievements.org/Game/55
  - Strider Hiryuu (J)
+ - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Target Earth (U) | Assault Suits Leynos (J)
+ - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
+ - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
+ - Trouble Shooter  http://retroachievements.org/Game/4726
  - Truxton
  - Twin Hawk
  - Twin Cobra
