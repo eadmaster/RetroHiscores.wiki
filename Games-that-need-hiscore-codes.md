@@ -138,6 +138,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Eliminate Down
  - ESWAT: City Under Siege
  - Fire Shark
+ - Flicky
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Granada
