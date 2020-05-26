@@ -128,6 +128,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Arrow Flash 
  - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
+ - Bonanza Bros.
  - Castlevania - Bloodlines
  - Chiki Chiki Boys (UE)
  - Darius II (J)
