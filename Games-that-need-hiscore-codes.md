@@ -108,12 +108,12 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 ## Sega Master System
  
  - Action Fighter
- - Aleste
  - Alex Kidd in Shinobi World
  - Bomber Raid
  - Fantasy Zone: The Maze | Opa Opa
  - Fantasy Zone II - The Tears of Opa-Opa 
  - Maze Hunter 3D  http://retroachievements.org/Game/10770
+ - Power Strike | Aleste
  - Power Strike 2 (E)
  - Shinobi
  - Wonder Boy
