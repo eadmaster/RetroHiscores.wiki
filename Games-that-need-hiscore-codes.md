@@ -101,6 +101,10 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Mr. Heli no Daibouken
  - Salamander (J)
 
+## MSX
+
+ - Space Manbow 
+
 ## Sega Master System
  
  - Action Fighter
