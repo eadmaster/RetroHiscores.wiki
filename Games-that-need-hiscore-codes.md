@@ -121,6 +121,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 ## Game Gear
 
  - Fantasy Zone Gear
+ - GG Aleste
  - GG Aleste 2 - Power Strike II 
  - GG Shinobi
  - Sonic Drift 2
