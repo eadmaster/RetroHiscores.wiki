@@ -103,7 +103,9 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## MSX
 
+ - Parodius - Tako Saves Earth
  - Space Manbow 
+ - Twinkle Star
 
 ## Sega Master System
  
