@@ -100,7 +100,9 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
+ - Ordyne
  - Salamander (J)
+ - Wonder Momo
 
 ## MSX
 
