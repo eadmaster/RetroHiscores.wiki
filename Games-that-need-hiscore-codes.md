@@ -99,6 +99,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Gradius (J)
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
+ - Ninja Spirit (U) | Saigou no Nindou (J)
  - Salamander (J)
 
 ## MSX
@@ -172,6 +173,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Target Earth (U) | Assault Suits Leynos (J)
  - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
  - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
+ - Toki | JuJu Densetsu
  - Trouble Shooter  http://retroachievements.org/Game/4726
  - Truxton
  - Twin Hawk
