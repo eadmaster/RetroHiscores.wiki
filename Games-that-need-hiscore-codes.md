@@ -135,6 +135,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
  - Air Buster
  - Alien Soldier
+ - Altered Beast
  - Arrow Flash 
  - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
@@ -151,6 +152,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Flicky
  - Gaiares
  - GleyLancer | Advanced Busterhawk Gley Lancer
+ - Golden Axe ("strength" grades counters only)
  - Granada
  - Joe & Mac
  - Hellfire
