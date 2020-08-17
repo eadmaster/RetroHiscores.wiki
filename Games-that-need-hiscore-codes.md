@@ -151,6 +151,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Fire Shark
  - Flicky
  - Gaiares
+ - Ghouls 'n Ghosts
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Golden Axe ("strength" grades counters only)
  - Granada
@@ -184,7 +185,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Twin Cobra
  - Whip Rush 2222 AD
  - Wings of Wor | Gynoug
- - Zero Wing (J)
+ - Zero Wing
 
 ## Sega CD
 
