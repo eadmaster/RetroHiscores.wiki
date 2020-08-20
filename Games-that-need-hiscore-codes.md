@@ -97,11 +97,13 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
  - Bikkuriman World (J)
  - Gradius (J)
+ - Heavy Unit
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
  - Ordyne
  - Salamander (J)
+ - Toy Shop Boys
  - Wonder Momo
 
 ## MSX
