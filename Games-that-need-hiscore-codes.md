@@ -94,19 +94,26 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## PC Engine / TurboGrafx-16
 
+ - After Burner 2
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
  - Bikkuriman World (J)
+ - Detana!! Twinbee
+ - Dragon Spirit
+ - Dragon Saber
  - Fantasy Zone 
  - Gradius (J)
  - Heavy Unit
+ - Image Fight
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
  - Ordyne
  - Salamander (J)
+ - Side Arms - Hyper Dyne
  - Space Harrier
  - Toy Shop Boys
  - Xevious - Fardraut Densetsu
+ - W Ring: The Double Rings
  - Wonder Momo
 
 ## MSX
