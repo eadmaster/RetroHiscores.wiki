@@ -116,6 +116,10 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - W Ring: The Double Rings
  - Wonder Momo
 
+## PC Engine CD
+
+ - Mystic Formula
+
 ## MSX
 
  - Parodius - Tako Saves Earth
