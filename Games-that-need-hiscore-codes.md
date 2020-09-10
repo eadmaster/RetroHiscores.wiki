@@ -94,9 +94,11 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## PC Engine / TurboGrafx-16
 
+ - 1943 Kai
  - After Burner 2
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
  - Bikkuriman World (J)
+ - Darius Plus
  - Detana!! Twinbee
  - Dragon Spirit
  - Dragon Saber
