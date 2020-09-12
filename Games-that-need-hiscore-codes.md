@@ -106,6 +106,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Gradius (J)
  - Heavy Unit
  - Image Fight
+ - Kato-Chan & Ken-Chan (J) | J.J. & Jeff (U)
  - Kiki Kaikai (J)
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
