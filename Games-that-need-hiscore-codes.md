@@ -128,6 +128,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Parodius - Tako Saves Earth
  - Space Manbow 
  - Twinkle Star
+ - Yuureikun | Mr. Ghost
 
 ## Sega Master System
  
