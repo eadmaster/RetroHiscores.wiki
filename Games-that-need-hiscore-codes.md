@@ -45,7 +45,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Takahashi Meijin no Bugutte Honey (J)
  - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown at game over screen)
  - TwinBee 3 - Poko Poko Dai Maou (J)
- - Zombie Nation 
+ - Zombie Nation (U) | Abarenbou Tengu (J)
 
 
 ## FDS
