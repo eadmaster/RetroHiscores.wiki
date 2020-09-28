@@ -76,6 +76,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Gradius III
  - Gokujou Parodius
  - Joe & Mac
+ - Kaizou Choujin Schbibinman Zero (J)
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
  - Ninja Warriors Again, The (J)
  - Parodius Da
