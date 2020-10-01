@@ -56,12 +56,13 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## GB
 
- - ~~Tetris (gameboy,tetris)~~  done by Leezer
+ - Alleyway
  - Castlevania Adventure
- - Motocross Maniacs | Bikers - Konami GB Collection Vol.3 (E) [C][!]
- - Lucky Monkey | Spanky's Quest (U)
  - Bubble Ghost
+ - Lucky Monkey | Spanky's Quest (U)
+ - Motocross Maniacs | Bikers - Konami GB Collection Vol.3 (E) [C][!]
  - SolarStriker
+ - ~~Tetris (gameboy,tetris)~~  done by Leezer
  
 
 ## SNES
@@ -167,6 +168,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Dangerous Seed
+ - Devilish
  - DJ Boy
  - Elemental Master (`genesis.elemast`)  http://retroachievements.org/Game/4247
  - Eliminate Down
