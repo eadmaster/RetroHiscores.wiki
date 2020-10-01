@@ -17,6 +17,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 ## NES
 
  - Adventures of Dino Riki, The (U) | Shin Jinrui: The New Type  (J)
+ - Arkanoid
+ - Arkanoid 2 (J)
  - Balloon Fight
  - ~~Banana Prince~~ done by KorobonFan, to be merged
  - Burai Fighter 
