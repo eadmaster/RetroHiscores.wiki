@@ -27,6 +27,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Super Contra (J), Super C  http://retroachievements.org/Game/1989
  - Daiku no Gen San | Hammerin' Harry
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
+ - Donkey Kong 3 ([sram hack here](https://www.romhacking.net/hacks/5442/))
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Duck Hunt (`nes,duckhunt`)
@@ -34,6 +35,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Ganbare Goemon! - Karakuri Douchuu (J)
  - Ghosts'n Goblins 
+ - Gradius ([sram hack here](https://www.romhacking.net/hacks/5415/))
  - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
