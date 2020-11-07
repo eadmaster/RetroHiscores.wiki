@@ -86,6 +86,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Ninja Warriors Again, The (J)
  - Parodius Da
  - Phalanx - The Enforce Fighter A-144
+ - Star Fox  [single stage scores shown in the map screen]
  - Street Fighter II The World Warrior
  - Sunset Riders
  - Super Aleste | Space Megaforce  http://retroachievements.org/achievement/44863
