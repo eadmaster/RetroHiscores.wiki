@@ -31,6 +31,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Double Dragon (U)
  - Double Dragon II - The Revenge (U) (PRG0) [!]
  - Duck Hunt (`nes,duckhunt`)
+ - Excitebike
  - Felix the Cat (U)
  - Final Mission (J) | S.C.A.T.: Special Cybernetic Attack Team | Action in New York
  - Ganbare Goemon! - Karakuri Douchuu (J)
