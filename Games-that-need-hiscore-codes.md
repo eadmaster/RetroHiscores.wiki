@@ -148,6 +148,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Maze Hunter 3D  http://retroachievements.org/Game/10770
  - Power Strike | Aleste
  - Power Strike 2 (E)
+ - Quartet (UE) | Double Target (J)
  - Shinobi
  - Wonder Boy
 
@@ -160,7 +161,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - GG Shinobi
  - Sonic Drift 2
 
-## Genesis
+## Genesis | Mega Drive
 
  - Air Buster
  - Alien Soldier
@@ -208,6 +209,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Target Earth (U) | Assault Suits Leynos (J)
  - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
  - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
+ - Thunder Fox
  - Toki | JuJu Densetsu
  - Trouble Shooter  http://retroachievements.org/Game/4726
  - Truxton
