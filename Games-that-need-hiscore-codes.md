@@ -39,7 +39,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Gradius ([sram hack here](https://www.romhacking.net/hacks/5415/))
  - ~~Gun Nac (`nes,gunnac`)~~  done by eadmaster, TODO: add options
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
- - ~~Hudson's Adventure Island III  (top score shown during the demo)~~ done by KorobonFan, to be merged
+ - Hudson's Adventure Island III  (top score shown during the demo?)
  - Isolated Warrior
  - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
@@ -52,6 +52,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation (U) | Abarenbou Tengu (J)
 
+ - Gimmick (continue from last stage)
+ - Magical Doropie (continue from last stage)
 
 ## FDS
 
