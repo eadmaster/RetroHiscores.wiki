@@ -108,11 +108,14 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - After Burner 2
  - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
  - Bikkuriman World (J)
+ - Bouken Danshaku Don - The Lost Sunheart
  - Darius Plus
  - Detana!! Twinbee
+ - Dead Moon
  - Dragon Spirit
  - Dragon Saber
  - Fantasy Zone 
+ - Final Soldier
  - Gradius (J)
  - Heavy Unit
  - Image Fight
