@@ -24,7 +24,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - ~~Burai Fighter~~ done by eadmaster
  - ~~Bucky O'Hare~~ done by KorobonFan, TODO: fix overwriting
  - Contra (`nes.contraj`)   http://retroachievements.org/game/1447
- - Super Contra (J), Super C  http://retroachievements.org/Game/1989
+ - ~~Super Contra (J), Super C~~  done by eadmaster
  - ~~Daiku no Gen San (J)~~ done by eadmaster
  - Dr. Mario (`nes.drmario`) https://www.reddit.com/r/EmuDev/comments/8upo34/rom_hacking_how_to_find_where_is_the_score_stored/
  - Donkey Kong 3 ([sram hack here](https://www.romhacking.net/hacks/5442/))
