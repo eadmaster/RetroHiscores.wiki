@@ -115,7 +115,6 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Dragon Spirit
  - Dragon Saber
  - Fantasy Zone 
- - Final Soldier
  - Gradius (J)
  - Heavy Unit
  - Image Fight
