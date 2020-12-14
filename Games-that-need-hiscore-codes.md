@@ -215,7 +215,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
  - Thunder Fox
  - Toki | JuJu Densetsu
- - Trouble Shooter  http://retroachievements.org/Game/4726
+ - ~~Trouble Shooter~~  done by eadmaster
  - Truxton
  - Twin Hawk
  - Twin Cobra
