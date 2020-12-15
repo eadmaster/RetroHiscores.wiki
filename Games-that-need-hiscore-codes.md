@@ -106,7 +106,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
  - 1943 Kai
  - After Burner 2
- - Blazing Lazers | GunHed  http://retroachievements.org/Game/2274
+ - ~~Blazing Lazers | GunHed~~ done by eadmaster
  - Bikkuriman World (J)
  - Bouken Danshaku Don - The Lost Sunheart
  - Darius Plus
