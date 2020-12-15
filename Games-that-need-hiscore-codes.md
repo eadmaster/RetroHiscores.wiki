@@ -167,7 +167,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## Genesis | Mega Drive
 
- - Air Buster
+ - ~~Air Buster~~  done by eadmaster
  - Alien Soldier
  - Altered Beast
  - Arrow Flash 
