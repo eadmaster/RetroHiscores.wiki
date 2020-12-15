@@ -171,7 +171,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Alien Soldier
  - Altered Beast
  - Arrow Flash 
- - Battle Mania - Dai Gin Jou  http://retroachievements.org/Game/3108
+ - ~~Battle Mania | Trouble Shooter~~  done by eadmaster
+ - ~~Battle Mania Daiginjou~~  done by eadmaster
  - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
  - Bonanza Bros.
  - Castlevania - Bloodlines
@@ -211,11 +212,10 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Strider Hiryuu (J)
  - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Target Earth (U) | Assault Suits Leynos (J)
- - ~~Thunder Force III (`genesis,tf3`)~~  done by Leezer
- - Thunder Force VI (`genesis.tf4j`) | Lightening Force  http://retroachievements.org/Game/293
+ - ~~Thunder Force III~~  done by Leezer
+ - ~~Thunder Force VI | Lightening Force~~  done by eadmaster
  - Thunder Fox
  - Toki | JuJu Densetsu
- - ~~Trouble Shooter~~  done by eadmaster
  - Truxton
  - Twin Hawk
  - Twin Cobra
