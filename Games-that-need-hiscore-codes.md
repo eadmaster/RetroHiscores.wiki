@@ -203,11 +203,13 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Revenge of Shinobi, The   http://retroachievements.org/Game/94
  - Ristar
  - Shadow Dancer - The Secret of Shinobi  http://retroachievements.org/Game/98
- - Shinobi 3: Return of the Ninja Master (`genesis.shinobi3`)  http://retroachievements.org/Game/64
+ - ~~Shinobi 3: Return of the Ninja Master~~ done by eadmaster
  - Space Harrier II  http://retroachievements.org/Game/81
  - Sol-Deace
  - Steel Empire, The
  - Streets of Rage  http://retroachievements.org/Game/55
+ - ~~Streets of Rage 2~~ done by eadmaster
+ - Streets of Rage 3
  - Strider Hiryuu (J)
  - Super Fantasy Zone  http://retroachievements.org/Game/2348
  - Target Earth (U) | Assault Suits Leynos (J)
