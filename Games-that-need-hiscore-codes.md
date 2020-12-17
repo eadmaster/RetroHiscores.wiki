@@ -207,7 +207,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Space Harrier II  http://retroachievements.org/Game/81
  - Sol-Deace
  - Steel Empire, The
- - Streets of Rage  http://retroachievements.org/Game/55
+ - ~~Streets of Rage~~ done by eadmaster
  - ~~Streets of Rage 2~~ done by eadmaster
  - Streets of Rage 3
  - Strider Hiryuu (J)
