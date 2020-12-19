@@ -172,7 +172,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Arrow Flash 
  - ~~Battle Mania | Trouble Shooter~~  done by eadmaster
  - ~~Battle Mania Daiginjou~~  done by eadmaster
- - Bio-Hazard Battle (U) | Crying - Asia Seimei Sensou (J)
+ - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
  - Castlevania - Bloodlines
  - Chiki Chiki Boys (UE)
