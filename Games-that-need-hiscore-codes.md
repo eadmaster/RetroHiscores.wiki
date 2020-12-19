@@ -190,7 +190,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - GleyLancer | Advanced Busterhawk Gley Lancer
  - Golden Axe ("strength" grades counters only)
  - Granada
- - ~~Joe & Mac~~ done by eadmaster
+ - Joe & Mac
  - Hellfire
  - ~~Mercs~~ done by eadmaster
  - ~~Midnight Resistance~~ done by eadmaster
@@ -210,8 +210,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - ~~Streets of Rage~~ done by eadmaster
  - ~~Streets of Rage 2~~ done by eadmaster
  - Streets of Rage 3
- - Strider Hiryuu (J)
- - Super Fantasy Zone  http://retroachievements.org/Game/2348
+ - ~~Strider Hiryuu (J)~~ done by eadmaster
+ - ~~Super Fantasy Zone~~  done by eadmaster
  - Target Earth (U) | Assault Suits Leynos (J)
  - ~~Thunder Force III~~  done by Leezer
  - ~~Thunder Force VI | Lightening Force~~  done by eadmaster
