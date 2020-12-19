@@ -180,7 +180,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Dangerous Seed
  - Devilish
  - DJ Boy
- - Elemental Master (`genesis.elemast`)  http://retroachievements.org/Game/4247
+ - ~~Elemental Master~~  done by eadmaster
  - Eliminate Down
  - ESWAT: City Under Siege
  - Fire Shark
@@ -192,8 +192,8 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Granada
  - ~~Joe & Mac~~ done by eadmaster
  - Hellfire
- - Mercs
- - Midnight Resistance
+ - ~~Mercs~~ done by eadmaster
+ - ~~Midnight Resistance~~ done by eadmaster
  - OutRun
  - OutRun 2019
  - Panorama Cotton  http://retroachievements.org/Game/4382
