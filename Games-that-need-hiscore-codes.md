@@ -166,14 +166,16 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
 
 ## Genesis | Mega Drive
 
+ - After Burner II
  - ~~Air Buster~~  done by eadmaster
- - Alien Soldier
+ - ~~Alien Soldier~~  done by eadmaster, TODO: add options and more stats?
  - Altered Beast
  - Arrow Flash 
  - ~~Battle Mania | Trouble Shooter~~  done by eadmaster
  - ~~Battle Mania Daiginjou~~  done by eadmaster
  - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
+ - Burning Force
  - Castlevania - Bloodlines
  - Chiki Chiki Boys (UE)
  - Darius II (J)
@@ -186,12 +188,13 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Fire Shark
  - Flicky
  - Gaiares
- - Ghouls 'n Ghosts
- - GleyLancer | Advanced Busterhawk Gley Lancer
+ - ~~Ghouls 'n Ghosts~~ done by eadmaster
+ - ~~GleyLancer | Advanced Busterhawk Gley Lancer~~  done by eadmaster
  - Golden Axe ("strength" grades counters only)
  - Granada
- - Joe & Mac
- - Hellfire
+ - ~~Joe & Mac Caveman Ninja~~  done by eadmaster
+ - ~~Hellfire~~  done by eadmaster
+ - Insector X
  - ~~Mercs~~ done by eadmaster
  - ~~Midnight Resistance~~ done by eadmaster
  - OutRun
@@ -220,6 +223,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Truxton
  - Twin Hawk
  - Twin Cobra
+ - Two Crude Dudes
  - Whip Rush 2222 AD
  - Wings of Wor | Gynoug
  - Zero Wing
