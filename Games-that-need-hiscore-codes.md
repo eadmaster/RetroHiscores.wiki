@@ -208,6 +208,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - Shadow Dancer - The Secret of Shinobi  http://retroachievements.org/Game/98
  - ~~Shinobi 3: Return of the Ninja Master~~ done by eadmaster
  - Space Harrier II  http://retroachievements.org/Game/81
+ - Slap Fight MD
  - Sol-Deace
  - Steel Empire, The
  - ~~Streets of Rage~~ done by eadmaster
