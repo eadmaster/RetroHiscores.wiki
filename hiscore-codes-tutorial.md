@@ -8,12 +8,8 @@ nes,crc32=d445f698:  ; rom crc32
 @:maincpu,program,7d7,6,0,0,ff  ; same format of the MAME datfile: "@<cputag>,<addressspace>,<address>,<length>,<value to wait for in the first byte/word>,<value to wait for in the last byte/word>,<optional prefill>"
 ; free comment here on the code, issues, etc.
 `````
-You can find the memory address and length with the way you prefer here i will suggest the quickest one i am using currently.
 
-Tips:
- - to speedup the search try looking for addresses in [GameHacking.org](https://gamehacking.org/) and [RetroAchievements](http://retroachievements.org).
- - for a quick lookup in the MAME softlist you can use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
-
+You can try looking for the memory address with the way you prefer here i will suggest the quickest one i am using currently.
 
 # Searching codes (quickest method)
 
@@ -40,7 +36,15 @@ nes,AnyGame:  ; make sure the system and filename matches here
 ````
  8. run `python state2hi.py AnyGame.state` again. An `AnyGame.hi` file will be generated.
  9. you can now test the generated hiscore file with `retroarch_hiscore_companion` and see if it works correctly.
+
  
+# Bonus tips
+
+ - If you cannot find any address try looking in [GameHacking.org](https://gamehacking.org/) and [RetroAchievements](http://retroachievements.org).
+ - for a quick lookup in the MAME softlist you can use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
+
+
+
 
 # See also
 
