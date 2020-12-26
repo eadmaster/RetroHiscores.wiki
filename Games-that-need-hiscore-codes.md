@@ -224,7 +224,7 @@ If you don't know how to use git feel free to open an [issue here](https://githu
  - Truxton
  - Twin Hawk
  - Twin Cobra
- - Two Crude Dudes
+ - ~~Two Crude Dudes~~  done by eadmaster
  - Whip Rush 2222 AD
  - Wings of Wor | Gynoug
  - Zero Wing
