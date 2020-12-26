@@ -38,7 +38,7 @@ walkthrough:
 nes,AnyGame:  ; make sure the system and filename matches here
 @:maincpu,program,<address>,<length>,<first byte>,<last byte> 
 ````
- 8. now you run `python state2hi.py AnyGame.state` again. An `AnyGame.hi` file will be generated.
+ 8. run `python state2hi.py AnyGame.state` again. An `AnyGame.hi` file will be generated.
  9. you can now test the generated hiscore file with `retroarch_hiscore_companion` and see if it works correctly.
  
 
