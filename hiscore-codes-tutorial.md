@@ -9,9 +9,10 @@ nes,crc32=d445f698:  ; rom crc32
 ; free comment here on the code, issues, etc.
 `````
 
-You can try looking for the memory address with the way you prefer here i will suggest the quickest one i am using currently.
+You can try looking for the memory address with the way you prefer here i will suggest the method i am using currently.
 
-# Searching codes (quickest method)
+
+# Searching codes via state2hi
 
 requirements:
  1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches make one where the actual hiscore is not shown on screen)
