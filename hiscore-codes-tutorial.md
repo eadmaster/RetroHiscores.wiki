@@ -9,7 +9,7 @@ nes,crc32=d445f698:  ; rom crc32
 ; free comment here on the code, issues, etc.
 `````
 
-You can try looking for the memory address with the way you prefer here i will suggest the method i am using currently.
+You can try looking for the memory address with the way you prefer. Here i will describe the method i am using currently.
 
 
 # Searching codes via state2hi
