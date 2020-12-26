@@ -42,7 +42,7 @@ nes,AnyGame:  ; make sure the system and filename matches here
  9. you can now test the generated hiscore file with `retroarch_hiscore_companion` and see if it works correctly.
  
 
-= See also =
+# See also
 
 [Old MAME guide here](https://highscore.mameworld.info/bellstut.htm).
 
