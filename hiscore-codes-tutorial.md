@@ -15,21 +15,31 @@ Tips:
  - for a quick lookup in the MAME softlist you can use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
 
 
-# Searching codes
+# Searching codes (quickest method)
 
 requirements:
  1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches start a new game and make sure the hiscore is still in memory)
  2. a screenshot of the actual hiscore
  3. an hex editor or [sfk](https://sourceforge.net/projects/swissfileknife/)
  4. [my state2hi script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py)
+ 5. retroarch + retroarch_hiscore_companion ([install guide here](https://github.com/eadmaster/console_hiscore/wiki/RetroArch-setup))
 
 walkthrough:
- 1. extract a 1:1 RAW memory dump from the savestate with `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state` ()
+ 1. extract a 1:1 RAW memory dump from the savestate with `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state`
  2. an `AnyGame.state.mem` file will be created, open with an hex editor
  3. open the hiscore screenshot and try searching for the numeric value as hex digits, or run from the cmdline: `sfk hexfind "AnyGame.state.mem" -bin "/01234567/"` (you may need to add a `0` in front of the string in order to have an even number of digits, or to remove the trailing zeroes which are often not stored).
- 4. if there are no matches try converting the hiscore value from a decimal to an hex base. You can use your system calculator app or `sfk hex 01234567`. Try searching this new value in the memory dump again.
- 5. if there are no matches try again adding or removing some trailing zeroes.
-
+  - if there are no matches try converting the hiscore value from a decimal to an hex base. You can use your system calculator app or `sfk hex 01234567`.
+  - if there are no matches try again adding or removing some trailing zeroes.
+ 4. try to guess the number of bytes used by the memory location, based on the space you see on the screenshot for the digits. Multiply this value by 2 and this will go in the `<length>` field.
+ 5. if you find only 1 memory address match at step 3 it is very likely it is the correct one, if you find more than 1 match you will have to try all of them to find the correct one.
+ 6. start the game again with retroarch and make a savestate with a fresh new game. Then run `state2hi` again on this state and check the values at the addresses you find at step 3: the hex value at `<address>` will go in <first byte> and the value at `<address>+<length>` will go in `<last byte>`.
+ 7. At this point you can add an entry in the datfile and start testing it with `retroarch_hiscore_companion`:
+````
+nes,AnyGame:  ; make sure the system and filename matches here
+@:maincpu,program,<address>,<length>,<first byte>,<last byte> 
+````
+ 8. to find the 
+ 
 
 = See also =
 
