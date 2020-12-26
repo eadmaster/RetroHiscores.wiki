@@ -1,7 +1,5 @@
 
-There is a [complete tutorial using MAME here](https://highscore.mameworld.info/bellstut.htm).
-
-Btw you can use any debugger you like to find codes, and i've added support for more rom naming formats. e.g.:
+example datfile entry:
 `````
 nes,smb:  ; mame softlist rom name
 nes,Super Mario Bros. (World):  ; nointro rom name
@@ -10,7 +8,30 @@ nes,crc32=d445f698:  ; rom crc32
 @:maincpu,program,7d7,6,0,0,ff  ; same format of the MAME datfile: "@<cputag>,<addressspace>,<address>,<length>,<value to wait for in the first byte/word>,<value to wait for in the last byte/word>,<optional prefill>"
 ; free comment here on the code, issues, etc.
 `````
+You can find the memory address and length with the way you prefer here i will suggest the one i am using currently.
 
 Tips:
- - to speedup the search try looking for address pointers in [RetroAchievements](http://retroachievements.org) and [GameHacking.org](https://gamehacking.org/).
+ - to speedup the search try looking for addresses in [GameHacking.org](https://gamehacking.org/) and [RetroAchievements](http://retroachievements.org).
  - for a quick lookup in the MAME softlist you can use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
+
+
+= Searching codes  =
+
+requirements:
+ 1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches start a new game and make sure the hiscore is still in memory)
+ 2. a screenshot of the actual hiscore
+ 3. an hex editor or [sfk](https://sourceforge.net/projects/swissfileknife/)
+ 4. [my state2hi script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py)
+
+walkthrough:
+ 1. extract a 1:1 RAW memory dump from the savestate with `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state` ()
+ 2. an `AnyGame.state.mem` file will be created, open with an hex editor
+ 3. open the hiscore screenshot and try searching for the numeric value as hex digit
+
+
+
+= See also =
+
+[Old MAME guide here](https://highscore.mameworld.info/bellstut.htm).
+
+
