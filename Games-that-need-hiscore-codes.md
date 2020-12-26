@@ -1,5 +1,5 @@
 There are 3 kind of games:
-1. games with records/top/hiscores keeping and viewing logic + builtin save support for them (e.g. SNES F-Zero)
+1. games with hiscores keeping and viewing logic + native save support for them via SRAM (e.g. SNES F-Zero)
 2. games with hiscores keeping and viewing logic, but no builtin save support, so they are lost once the machine is powered off (like NES Super Mario Bros and the others in this list)
 3. games with no native hiscores keeping and viewing logic, which only keep the score of the current session (like NES Super Mario Bros 3)
 
@@ -7,11 +7,11 @@ There are 3 kind of games:
 
 Btw adding support for hiscore keeping to games of the 3rd kind is totally doable, so i am opening an [issue for that](https://github.com/eadmaster/console_hiscore/issues/2).
 
-Contributions are welcomed since i am very slow at finding new codes, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the codes are working correctly.
+A tutorial on [how to make new codes is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
+
+Contributions are welcomed, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the codes are working correctly.
 
 If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
-
-A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
 
 
 ## NES
