@@ -176,7 +176,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
  - Burning Force
- - Castlevania - Bloodlines
+ - Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Dangerous Seed
@@ -199,7 +199,7 @@ A tutorial on the [hiscore datfile format is here](https://github.com/eadmaster/
  - ~~Midnight Resistance~~ done by eadmaster
  - OutRun
  - OutRun 2019
- - Panorama Cotton  http://retroachievements.org/Game/4382
+ - Panorama Cotton (also save unlocked game modes) http://retroachievements.org/Game/4382
  - Raiden Trad
  - Rainbow Islands - The Story of Bubble Bobble 2
  - Ranger-X | Ex-Ranza http://retroachievements.org/Game/556
