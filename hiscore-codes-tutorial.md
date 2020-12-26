@@ -18,7 +18,7 @@ Tips:
 # Searching codes (quickest method)
 
 requirements:
- 1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches start a new game and make sure the hiscore is still in memory)
+ 1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches make one where the actual hiscore is not shown on screen)
  2. a screenshot of the actual hiscore
  3. an hex editor or [sfk](https://sourceforge.net/projects/swissfileknife/)
  4. [my state2hi script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py)
