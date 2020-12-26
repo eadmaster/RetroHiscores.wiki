@@ -175,8 +175,8 @@ If you don't know how to use git feel free to open an [issue here](https://githu
  - ~~Battle Mania Daiginjou~~  done by eadmaster
  - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
- - Burning Force
- - Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)
+ - ~~Burning Force~~  done by eadmaster
+ - ~~Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)~  done by eadmaster
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Dangerous Seed
