@@ -32,13 +32,13 @@ walkthrough:
   - if there are no matches try again adding or removing some trailing zeroes.
  4. try to guess the number of bytes used by the memory location, based on the space you see on the screenshot for the digits. Multiply this value by 2 and this will go in the `<length>` field.
  5. if you find only 1 memory address match at step 3 it is very likely the correct one, if you find more than 1 match you will have to try all of them to find the correct one.
- 6. start the game again with Retroarch and make another savestate with a fresh new game. Then run `state2hi` again on this state and check the values at the addresses you find at step 3: the hex value at `<address>` will go in <first byte> and the value at `<address>+<length>` will go in `<last byte>`.
+ 6. start the game again with Retroarch and make another savestate with a fresh new game. Then run `state2hi` again on this state and check the values at the address you find at step 3: the hex value at `<address>` will go in <first byte> and the value at `<address>+<length>` will go in `<last byte>`.
  7. At this point you can add an entry in the datfile:
 ````
 nes,AnyGame:  ; make sure the system and filename matches here
 @:maincpu,program,<address>,<length>,<first byte>,<last byte> 
 ````
- 8. now you run `python state2hi.py AnyGame.state`` again on your first savestate. An `AnyGame.hi` will be generated.
+ 8. now you run `python state2hi.py AnyGame.state`` again. An `AnyGame.hi` will be generated.
  9. you can now test the generated hiscore file with `retroarch_hiscore_companion` and see if it works correctly.
  
 
