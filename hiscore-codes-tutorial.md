@@ -27,7 +27,7 @@ walkthrough:
  3. try searching for the numeric value of the hiscore as hex digits, or run from the cmdline: `sfk hexfind "AnyGame.state.mem" -bin "/01234567/"` (you may need to add a `0` in front of the string in order to have an even number of digits).
   - if there are no matches try converting the hiscore value from a decimal to an hex base. You can use your system calculator app or `sfk hex 01234567`.
   - if there are no matches try again adding or removing some trailing zeroes.
- 4. try to guess the number of bytes used by the memory location, based on the space you see on the screenshot for the digits. Multiply this value by 2 and this will go in the `<length>` field.
+ 4. try to guess the number of bytes used by the memory location, based on the space you see on the screenshot for the digits. Convert this value to hex and this will go in the `<length>` field.
  5. if you find only 1 memory address match at step 3 it is very likely the correct one, if you find more than 1 match you will have to try all of them to find the correct one.
  6. start the game again with Retroarch and make another savestate with a fresh new game. Then run `state2hi` again on this state and check the values at the address you find at step 3: the hex value at `<address>` will go in <first byte> and the value at `<address>+<length>` will go in `<last byte>`.
  7. At this point you can add an entry in the datfile:
