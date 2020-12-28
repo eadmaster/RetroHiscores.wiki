@@ -17,12 +17,11 @@ Because they are not portable across different emulators and may even break betw
 - they do not have any header and integrity check, so correct file naming must be kept for them to work properly.
 - they could still break if the corresponding codes in the datfile are changed.
 
-To address these issues see [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1).
+To address the last 2 issues see [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1).
 
 > What about Retroarch support?
 
 I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). If [a builtin lua interpreter is added in RA](https://github.com/libretro/RetroArch/issues/6454) then the MAME plugin could be ported.
-As alternative you can try exporting hiscores from savestates with [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py) (has limited compatibility with different emulators).
 
 > What about flashcarts support?
 
