@@ -9,7 +9,7 @@ Btw adding support for hiscore keeping to games of the 3rd kind is totally doabl
 
 A tutorial on [how to make new codes is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
 
-Contributions are welcomed, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/plugins/hiscore/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the codes are working correctly.
+Contributions are welcomed, just send me a pull request on [this file](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore.dat) + include an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the codes are working correctly.
 
 If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
 
