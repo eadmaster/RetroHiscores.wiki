@@ -6,9 +6,10 @@ No updated plugin currently
 # MAME ver. <= v0.226
 
  1. Download [this archive](https://github.com/eadmaster/console_hiscore/archive/master.zip), and extract `console_hiscore-master/mame_plugins/console_hiscore_pre227` in the MAME `plugins` folder. Then rename `console_hiscore_pre227` as `console_hiscore`.
- 2. make sure `plugins` are enabled in you `mame.ini`;
- 3. create an `hi` folder in `$HOME/.mame` if it does not exists;
- 4. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` folder, and check if they are loading correctly.
+ 2. extract `console_hiscore-master/console_hiscore.dat` in the `plugins/console_hiscore` folder.
+ 3. make sure `plugins` are enabled in you `mame.ini`;
+ 4. create an `hi` folder in `$HOME/.mame` if it does not exists;
+ 5. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` folder, and check if they are loading correctly.
 
 TIP: you can run mame in verbose mode and check the console logs for errors.
 
