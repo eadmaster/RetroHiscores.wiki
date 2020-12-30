@@ -1,20 +1,16 @@
 
-# MAME ver. >= v0.222 (WIP)
+# MAME ver. >= v0.227 (after the [Lua API overhaul](https://www.mamedev.org/?p=491))
 
-[Pending MAME pull request](https://github.com/mamedev/mame/pull/6484).
+No updated plugin currently
 
- 1. you only need to download the [latest datfile](https://raw.githubusercontent.com/eadmaster/console_hiscore/master/plugins/hiscore/console_hiscore.dat) and save it in the MAME `plugins/hiscore` folder.
+# MAME ver. <= v0.226
+
+ 1. Download [this archive](https://github.com/eadmaster/console_hiscore/archive/master.zip), and extract `console_hiscore-master/mame_plugins/console_hiscore_pre227` in the MAME `plugins` folder. Then rename `console_hiscore_pre227` as `console_hiscore`.
  2. make sure `plugins` are enabled in you `mame.ini`;
  3. create an `hi` folder in `$HOME/.mame` if it does not exists;
  4. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` folder, and check if they are loading correctly.
 
-TIP: you can run mame in verbose mode and check the console logs.
-
-# MAME ver. <= v0.221
-
- 1. download [this zip file](https://github.com/eadmaster/console_hiscore/archive/master.zip);
- 2. extract the `plugins/hiscore` subfolder in your mame installation path (e.g. `/usr/share/games/mame/plugins` on Linux) and overwrite the existing files;
- 3. continue from point 2. in the previous section.
+TIP: you can run mame in verbose mode and check the console logs for errors.
 
 # MAME ver. <= v0.192
 
@@ -29,3 +25,4 @@ To change this path to a fixed location, you have to create a file named `hiscor
 hi_path       $HOME/.mame/hi
 ````
 
+[Old pending MAME pull request](https://github.com/mamedev/mame/pull/6484).
