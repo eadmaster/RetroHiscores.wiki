@@ -1,9 +1,9 @@
 
->  Why savestates are bad for keeping my hiscores?
+#  Why savestates are bad for keeping my hiscores?
 
 Because they are not portable across different emulators and may even break between different versions of the same emulator.
 
->  What is good about `.hi` hiscore files?
+#  What is good about `.hi` hiscore files?
 
 - they are emulator-agnostic (and often region-agnostic too);
 - they take less space than savestates;
@@ -11,7 +11,7 @@ Because they are not portable across different emulators and may even break betw
 - in addition to hiscores, they can save extra stuff like settings, unlocked extras, game progress, etc.
 - you can type in your old records with an hex editor (as a digital backup for photos and paper)
 
->  What is bad about `.hi` hiscore files?
+#  What is bad about `.hi` hiscore files?
 
 - they need the correct RAM address(es) to be found for each game and stored in the [datfile](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore/console_hiscore.dat);
 - they do not have any header and integrity check, so correct file naming must be kept for them to work properly.
@@ -19,12 +19,11 @@ Because they are not portable across different emulators and may even break betw
 
 To address the last 2 issues see [my proposal for a new hiscore file format](https://github.com/eadmaster/console_hiscore/issues/1).
 
-
-> Aren't SRAM patches better, since they works without any extra piece of software?
+# Aren't SRAM patches better, since they works without any extra piece of software?
 
 Yes, but they need more time and effort to be created.
 
-> Can you track hiscores for all the games?
+# Can you track hiscores for all the games?
 
 In theory yes, but actually there are 3 kind of games:
 1. games with hiscores keeping and viewing logic + native save support for them via SRAM (e.g. SNES F-Zero)
@@ -36,11 +35,12 @@ In theory yes, but actually there are 3 kind of games:
 Btw adding support for hiscore keeping to games of the 3rd kind is totally doable, so i am opening an [issue for that](https://github.com/eadmaster/console_hiscore/issues/2).
 
 
-> What about Retroarch support?
+# What about Retroarch support?
 
 I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). A better integration via native code or via [a builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454) should also be possible.
 
-> What about flashcarts support?
+
+# What about flashcarts support?
 
 Probably doable on flashcarts that have system RAM access like the sd2snes/FXPAK PRO and the Mega Everdrive.
 However i think it is not worth asking until we have enough codes in the datfile, so [help adding them if interested](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes).
