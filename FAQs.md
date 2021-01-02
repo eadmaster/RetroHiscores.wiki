@@ -26,7 +26,7 @@ Yes, but they need more time and effort to be created.
 ### Can you track hiscores for all the games?
 
 In theory yes, but actually there are 3 kind of games:
-1. games with hiscores keeping and viewing logic + native save support for them via SRAM (e.g. SNES F-Zero)
+1. games with hiscores keeping and viewing logic + native save support for them via SRAM (e.g. SNES F-Zero) -> no need to hack these
 2. games with hiscores keeping and viewing logic, but no builtin save support, so they are lost once the machine is powered off (like NES Super Mario Bros and the others in this list)
 3. games with no native hiscores keeping and viewing logic, which only keep the score of the current session (like NES Super Mario Bros 3)
 
