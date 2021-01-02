@@ -5,7 +5,7 @@ Contributions are welcomed, just edit [this file](https://github.com/eadmaster/c
 
 If you don't know how to use git feel free to open an [issue here](https://github.com/eadmaster/console_hiscore/issues), but merging will take more time this way.
 
-Also please read [this FAQ on supported games](https://github.com/eadmaster/console_hiscore/wiki/FAQs#user-content-can-you-track-hiscores-for-all-the-games).
+Also please read [this FAQ about supported games](https://github.com/eadmaster/console_hiscore/wiki/FAQs#user-content-can-you-track-hiscores-for-all-the-games).
 
 
 ## NES
