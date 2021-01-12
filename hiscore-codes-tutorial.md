@@ -14,7 +14,7 @@ This is the general hiscore loading logic:
  2. if there is an hiscore file saved on disk matching the current game it is loaded into RAM at the same address and becomes visible ingame.
  3. the loader script/plugin will then keep monitoring that same address to see if the previous stored value *changes* (any alteration counts, regardless of the actual value itself). When it does it will immediately backup the new value to the associated hiscore file and repeat step 3 until the emulation is terminated.
 
-This simple logic works fine with [many arcade games in MAME](https://github.com/mamedev/mame/blob/master/plugins/hiscore/hiscore.dat), and it is easy to implement from scratch.
+This simple logic works fine with [many arcade games](https://github.com/mamedev/mame/blob/master/plugins/hiscore/hiscore.dat), and it is easy to implement from scratch.
 
 You can try looking for the memory address the way you prefer. Here i will describe the method i am using currently.
 
