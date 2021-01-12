@@ -1,4 +1,3 @@
-
 A tutorial on [how to make new codes is here](https://github.com/eadmaster/console_hiscore/wiki/hiscore-codes-tutorial).
 
 Contributions are welcomed, just edit [this file](https://github.com/eadmaster/console_hiscore/blob/master/console_hiscore.dat) and send me a pull request. If possible also include a screenshot and an hiscore file sample in the [`hi` dir](https://github.com/eadmaster/console_hiscore/tree/master/hi), so i can quickly check that the codes are working correctly.
@@ -70,6 +69,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Bio Metal | BioMetal  http://retroachievements.org/game/434
  - Blazeon
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
+ - Cybernator | Assault Suits Valken (J) (hiscore shown at gameover screen)
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Darius Force (J) | Super Nova (U)  http://retroachievements.org/game/1223
  - Darius Twin (U)  http://retroachievements.org/achievement/27242
