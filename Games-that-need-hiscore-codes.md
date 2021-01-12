@@ -170,6 +170,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
  - ~~Burning Force~~  done by eadmaster
+ - Castle of Illusion Starring Mickey Mouse (hiscore shown between levels only?)
  - ~~Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)~  done by eadmaster
  - Chiki Chiki Boys (UE)
  - Darius II (J)
