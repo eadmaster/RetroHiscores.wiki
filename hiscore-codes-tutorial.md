@@ -25,8 +25,9 @@ requirements:
  1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches make one where the actual hiscore is not shown on screen)
  2. a screenshot of the actual hiscore
  3. an hex editor or [sfk](https://sourceforge.net/projects/swissfileknife/)
- 4. [my state2hi script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py)
- 5. retroarch + retroarch_hiscore_companion ([install guide here](https://github.com/eadmaster/console_hiscore/wiki/RetroArch-setup))
+ 4. python3
+ 5. [my state2hi script](https://github.com/eadmaster/console_hiscore/blob/master/tools/state2hi.py)
+ 6. RetroArch + retroarch_hiscore_companion script ([install guide here](https://github.com/eadmaster/console_hiscore/wiki/RetroArch-setup))
 
 walkthrough:
  1. extract a 1:1 RAW memory dump from the savestate with `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state`
