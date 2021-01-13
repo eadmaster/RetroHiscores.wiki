@@ -69,7 +69,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Bio Metal | BioMetal  http://retroachievements.org/game/434
  - Blazeon
  - ~~Choujikuu Yousai Macross - Scrambled Valkyrie (J)~~  done by eadmaster, TODO: add options
- - Cybernator | Assault Suits Valken (J) (hiscore shown at gameover screen)
+ - Cybernator | Assault Suits Valken (J) (hiscore shown at gameover screen and when the game is finished)
  - Contra III - The Alien Wars  http://retroachievements.org/game/344
  - Darius Force (J) | Super Nova (U)  http://retroachievements.org/game/1223
  - Darius Twin (U)  http://retroachievements.org/achievement/27242
@@ -170,7 +170,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - ~~Bio-Hazard Battle (U)~~  done by eadmaster
  - Bonanza Bros.
  - ~~Burning Force~~  done by eadmaster
- - Castle of Illusion Starring Mickey Mouse (hiscore shown between levels only?)
+ - Castle of Illusion Starring Mickey Mouse (hiscore shown between levels only)
  - ~~Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)~  done by eadmaster
  - Chiki Chiki Boys (UE)
  - Darius II (J)
