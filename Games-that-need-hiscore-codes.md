@@ -215,6 +215,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - ~~Thunder Force III~~  done by Leezer
  - ~~Thunder Force VI | Lightening Force~~  done by eadmaster
  - Thunder Fox
+ - Tiny Toon Adventures - Buster's Hidden Treasure
  - Toki | JuJu Densetsu
  - Truxton
  - Twin Hawk
