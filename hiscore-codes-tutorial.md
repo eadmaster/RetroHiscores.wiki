@@ -16,7 +16,7 @@ This is the general hiscore loading logic:
 
 This simple logic works fine with [many arcade games](https://github.com/mamedev/mame/blob/master/plugins/hiscore/hiscore.dat), and it is easy to implement from scratch.
 
-Note that some games may require multiple addresses to check and/or may need to check multiple initialization bytes. For the latter case you may want to break a single memory region in 2+ smaller consecutive regions.
+Note that some games may require multiple memory addresses to check and/or may need to check multiple initialization bytes. For the latter case you may want to break a single memory region in 2+ smaller consecutive regions.
 
 You can try looking for the memory address the way you prefer. Here i will describe the method i am using currently.
 
