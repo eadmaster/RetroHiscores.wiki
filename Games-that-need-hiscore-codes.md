@@ -79,6 +79,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Gokujou Parodius
  - Joe & Mac
  - Kaizou Choujin Schbibinman Zero (J)
+ - Magical Quest Starring Mickey Mouse
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
  - Ninja Warriors Again, The (J)
  - Parodius Da
@@ -171,7 +172,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Bonanza Bros.
  - ~~Burning Force~~  done by eadmaster
  - Castle of Illusion Starring Mickey Mouse (hiscore shown between levels only)
- - ~~Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)~  done by eadmaster
+ - ~~Castlevania - Bloodlines | Vampire Killer (hiscore shown in the game over screen only, not saved when the game is completed)~~  done by eadmaster
  - Chiki Chiki Boys (UE)
  - Darius II (J)
  - Dangerous Seed
