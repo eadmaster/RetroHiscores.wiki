@@ -78,6 +78,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Gradius III
  - Gokujou Parodius
  - Joe & Mac
+ - Joe & Mac 2 (hiscore shown in continue screen)
  - Kaizou Choujin Schbibinman Zero (J)
  - Magical Quest Starring Mickey Mouse
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
