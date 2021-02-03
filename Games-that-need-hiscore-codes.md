@@ -82,7 +82,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Kaizou Choujin Schbibinman Zero (J)
  - Magical Quest Starring Mickey Mouse
  - ~~Marchen Adventure Cotton 100%~~  done by eadmaster, TODO: add options
- - Nankoku Shounen Papuwa-kun (J) [save finished stages, current level and XPs]
+ - Nankoku Shounen Papuwa-kun (J) [save finished stages, current level, XPs and lives]
  - Ninja Warriors Again, The (J)
  - Parodius Da
  - Phalanx - The Enforce Fighter A-144
