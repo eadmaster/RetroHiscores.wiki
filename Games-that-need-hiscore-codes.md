@@ -65,6 +65,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
 
 ## SNES
 
+ - Act Raiser 2
  - ~~Axelay (`snes,axelay`)~~  done by eadmaster, TODO: add options
  - Bio Metal | BioMetal  http://retroachievements.org/game/434
  - Blazeon
