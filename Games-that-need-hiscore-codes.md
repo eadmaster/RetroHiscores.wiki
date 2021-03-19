@@ -236,6 +236,8 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
 ## Saturn
 
  - Darius Gaiden
+ - Galaxy Fight
+ - Suiko Enbu | Outlaws Of The Lost Dynasty | Dark Legend
 
 ## Dreamcast
 
