@@ -111,7 +111,8 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Dead Moon
  - Dragon Spirit
  - Dragon Saber
- - Fantasy Zone 
+ - Fantasy Zone
+ - Final Blaster 
  - Gradius (J)
  - Heavy Unit
  - Image Fight
