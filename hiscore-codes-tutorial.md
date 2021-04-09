@@ -24,7 +24,7 @@ You can try looking for the memory address/range the way you prefer. Here i will
 # Searching codes via state2hi
 
 requirements:
- 1. a savestate of the game you want to add with the hiscore beaten (to minimize incorrect matches make one where the actual hiscore is not shown on screen)
+ 1. a savestate of the game you want to add with the default hiscore beaten (to minimize incorrect matches make one where the actual hiscore is not shown on screen)
  2. a screenshot of the actual hiscore
  3. an hex editor or [sfk](https://sourceforge.net/projects/swissfileknife/)
  4. python3
@@ -32,7 +32,7 @@ requirements:
  6. RetroArch + retroarch_hiscore_companion script ([install guide here](https://github.com/eadmaster/console_hiscore/wiki/RetroArch-setup))
 
 walkthrough:
- 1. extract a 1:1 RAW memory dump from the savestate with `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state`
+ 1. extract a 1:1 RAW memory dump from the savestate with the command `STATE2HI_DEBUG=1  python state2hi.py AnyGame.state`
  2. an `AnyGame.state.mem` file will be created, open it with an hex editor.
  3. try searching for the numeric value of the hiscore as hex digits, or run from the cmdline: `sfk hexfind "AnyGame.state.mem" -bin "/01234567/"` (you may need to add a `0` in front of the string in order to have an even number of digits).
   - if there are no matches try converting the hiscore value from a decimal to an hex base. You can use your system calculator app or `sfk hex 01234567`.
@@ -53,8 +53,6 @@ nes,AnyGame:  ; make sure the system and filename matches here
 
  - If you cannot find any address try looking in [GameHacking.org](https://gamehacking.org/) and [RetroAchievements](http://retroachievements.org).
  - for a quick lookup in the MAME softlist you can use this bash function: `messfind() { mame -listsoftware $1 | awk -v 'IGNORECASE=1' -v RS="<software" '/'"$2"'/ { print $0 }' | less ; }`
-
-
 
 
 # See also
