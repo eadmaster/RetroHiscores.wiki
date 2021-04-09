@@ -38,7 +38,7 @@ Btw adding support for hiscore buffering to games of the 3rd kind is totally doa
 
 ### What about Retroarch support?
 
-I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). A better integration via native code or via [a builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454) should also be possible, but it is not in my plans currently.
+I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). A better integration via native code or via [the builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454) should also be possible, but it is not in my plans currently.
 
 
 ### What about flashcarts support?
