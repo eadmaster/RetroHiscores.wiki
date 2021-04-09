@@ -27,7 +27,7 @@ Yes, but they need more time and effort to be created.
 
 In theory yes, but actually there are 4 kind of games:
 1. games with builtin hiscores buffering and save support (usually via SRAM, like SNES F-Zero) -> no need to hack these
-2. games with hiscores buffering, but no builtin save support (so the hiscores are lost once the machine is powered off, like NES Super Mario Bros and the others in [this list](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes)) -> **these are the only ones i am interested to hack**
+2. games with hiscores buffering, but no builtin save support (so the hiscores are lost once the machine is powered off, like NES Super Mario Bros and the others in [this list](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes)) -> **these are the only ones i am interested to hack currently**
 3. games with no hiscores buffering, which only keep the score of the current session (like NES Super Mario Bros 3) -> not supported currently, but check [this issue](https://github.com/eadmaster/console_hiscore/issues/2)
 4. games with no scoring system at all  -> not trivial to support
 
