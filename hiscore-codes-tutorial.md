@@ -10,7 +10,7 @@ nes,crc32=d445f698:  ; rom crc32
 `````
 
 This is the general hiscore loading logic:
- 1. when the game is started the loader routine will start checking the start and end bytes values at the `<address>` specified. When they match the hiscore is considered "initialized" by the game and we move onto the next step.
+ 1. when the game is started the loader routine will start checking the start and end bytes at the `<address>` specified. When they match the hiscore is considered "initialized" by the game and we move onto the next step.
  2. if there is an hiscore file saved on disk matching the current game, it is loaded in RAM at the same address and becomes visible ingame.
  3. the loader routine will then keep monitoring that same address to see if the previous stored value *changes* (any alteration counts, regardless of the actual value itself). When it does it will immediately backup the new value to the associated hiscore file and repeat step 3 until the emulation is terminated.
 
