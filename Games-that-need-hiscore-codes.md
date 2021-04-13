@@ -132,6 +132,8 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
 ## PC Engine CD
 
  - Mystic Formula
+ - Gradius II - Gofer no Yabou (Japan)
+ - Ginga Fukei Densetsu Sapphire (Japan)
 
 ## MSX
 
