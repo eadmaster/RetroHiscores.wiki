@@ -121,6 +121,7 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
  - Ordyne
+ - Rabio Lepus Special (hiscore shown in gameover screen)
  - Salamander (J)
  - Side Arms - Hyper Dyne
  - Space Harrier
