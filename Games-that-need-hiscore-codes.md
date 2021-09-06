@@ -34,14 +34,20 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - ~~Hudson's Adventure Island II  (top score shown during the demo)~~ done by KorobonFan & eadmaster
  - Hudson's Adventure Island III  (top score shown during the demo?)
  - Isolated Warrior
+ - Kung Fu | Spartan X
  - ~~Mad City (J) | Adventures of Bayou Billy (U)~~ done by KorobonFan, to be merged
  - ~~Matendouji | Conquest of the Crystal Palace~~ done by KorobonFan
  - ~~New Ghostbusters II (J)~~  done by eadmaster
+ - Quarth 
  - Robocco Wars
+ - Star Soldier
  - Summer Carnival '92 - Recca
  - ~~Super Mario Bros. (`nes,smb`)~~  done by Leezer & eadmaster
  - Takahashi Meijin no Bugutte Honey (J)
+ - Terra Cresta
  - Tokkyuu Shirei | Solbrain | Shatterhand (U) (hiscore shown at game over screen)
+ - Toki
+ - Twinbee
  - TwinBee 3 - Poko Poko Dai Maou (J)
  - Zombie Nation (U) | Abarenbou Tengu (J)
 
@@ -205,7 +211,9 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - ~~Joe & Mac Caveman Ninja~~  done by eadmaster
  - ~~Hellfire~~  done by eadmaster
  - Insector X
+ - Marble Madness
  - ~~Mercs~~ done by eadmaster
+ - Michael Jackson's Moonwalker
  - ~~Midnight Resistance~~ done by eadmaster
  - OutRun
  - OutRun 2019
