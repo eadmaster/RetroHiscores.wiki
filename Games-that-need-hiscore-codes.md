@@ -103,9 +103,11 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
 ## PC Engine / TurboGrafx-16
 
  - 1943 Kai
+ - Aero Blasters
  - After Burner 2
  - ~~Blazing Lazers | GunHed~~ done by eadmaster
  - Bikkuriman World (J)
+ - Columns
  - Darius Plus
  - Detana!! Twinbee
  - Dead Moon
@@ -121,14 +123,19 @@ Also please read [this FAQ about supported games](https://github.com/eadmaster/c
  - Mr. Heli no Daibouken
  - Ninja Spirit (U) | Saigou no Nindou (J)
  - Ordyne
+ - Outrun
+ - Puzznic 
  - Rabio Lepus Special (hiscore shown in gameover screen)
  - Salamander (J)
  - Side Arms - Hyper Dyne
  - Space Harrier
+ - Tatsujin
  - Toy Shop Boys
  - Xevious - Fardraut Densetsu
  - W Ring: The Double Rings
  - Wonder Momo
+ - Vigilante
+ - Volfied
 
 ## PC Engine CD
 
