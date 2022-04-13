@@ -23,8 +23,6 @@ To address the last 2 issues see [my proposal for a new hiscore file format](htt
 
 Yes, but they need more time and effort to be created.
 
-([BillyTime! Games](https://www.romhacking.net/community/5637/) made some of these patches for the SMD recently.)
-
 ### Can you track hiscores for all the games?
 
 In theory yes, but actually there are 4 kind of games:
