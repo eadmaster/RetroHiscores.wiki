@@ -23,6 +23,12 @@ To address the last 2 issues see [my proposal for a new hiscore file format](htt
 
 Yes, but they need more time and effort to be created.
 
+You can find some of them here:
+
+ - [for the NES](https://nes.goondocks.se/patches2.php)
+ - [for the SMD](https://www.romhacking.net/community/5637/)
+
+
 ### Can you track hiscores for all the games?
 
 In theory yes, but actually there are 4 kind of games:
