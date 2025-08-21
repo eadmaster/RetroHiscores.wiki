@@ -5,8 +5,8 @@ No updated plugin currently
 
 # MAME ver. <= v0.226
 
- 1. Download [this archive](https://github.com/eadmaster/console_hiscore/archive/master.zip), and extract `console_hiscore-master/mame_plugins/console_hiscore_pre227` in the MAME `plugins` folder. Then rename `console_hiscore_pre227` as `console_hiscore`.
- 2. extract `console_hiscore-master/console_hiscore.dat` in the `plugins/console_hiscore` folder.
+ 1. Download [this archive](https://github.com/eadmaster/console_hiscore/archive/master.zip), and extract `_old/mame_plugins/console_hiscore_pre227` in the MAME `plugins` folder. Then rename `console_hiscore_pre227` as `console_hiscore`.
+ 2. extract `console_hiscore.dat` in the `plugins/console_hiscore` folder.
  3. make sure `plugins` are enabled in you `mame.ini` and add this line in `plugin.ini`: `console_hiscore                   1`.
  4. create an `hi` folder in `$HOME/.mame` if it does not exists;
  5. download some [sample hiscores](https://github.com/eadmaster/console_hiscore/tree/master/hi), copy them in the mame `hi` folder, and check if they are loading correctly.
@@ -15,7 +15,7 @@ TIP: you can run mame in verbose mode and check the console logs for errors.
 
 # MAME ver. <= v0.192
 
-These MAME versions have no lua scripting support, but you can still generate hiscores via debug scripts. Check [this python script](https://github.com/eadmaster/console_hiscore/blob/master/tools/mame_mkhiscoredebugscript.py).
+These MAME versions have no lua scripting support, but you can still generate hiscores via debug scripts. Check [this python script](https://github.com/eadmaster/console_hiscore/blob/master/_old/tools/mame_mkhiscoredebugscript.py).
 
 # Hiscores location
 
