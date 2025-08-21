@@ -38,12 +38,11 @@ In theory yes, but actually there are 4 kind of games:
 4. games with no scoring system at all  -> not trivial to support
 
 
-### What about Retroarch support?
+### What about MAME support?
 
-I've written a [companion script](https://github.com/eadmaster/console_hiscore/blob/master/tools/retroarch_hiscore_companion.py) using the [Network Control Interface](https://docs.libretro.com/development/retroarch/network-control-interface/). A better integration via native code or via [the builtin lua interpreter](https://github.com/libretro/RetroArch/issues/6454) is also be possible, but it is not in my plans currently.
+There is a [script compatible only with older MAME version](https://github.com/eadmaster/RetroHiscores/wiki/MAME-plugin-installation).
 
 
 ### What about flashcarts support?
 
 Probably doable on flashcarts that have system RAM access like the sd2snes/FXPAK PRO and the Mega Everdrive.
-However i think it is not worth asking until we have enough codes in the datfile, so [help adding them if interested](https://github.com/eadmaster/console_hiscore/wiki/Games-that-need-hiscore-codes).
