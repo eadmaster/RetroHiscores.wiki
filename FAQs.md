@@ -25,8 +25,8 @@ Yes, but they need more time and effort to be created.
 
 You can find some of them here:
 
- - [for the NES](https://nes.goondocks.se/patches2.php)
- - [for the SMD](https://www.romhacking.net/community/5637/)
+ - [for the NES](https://web.archive.org/web/20220412021121/https://nes.goondocks.se/patches2.php)
+ - [for the SMD](https://romhackplaza.org/recently-added/?_modifications=save-load)
 
 
 ### Can you track hiscores for all the games?
